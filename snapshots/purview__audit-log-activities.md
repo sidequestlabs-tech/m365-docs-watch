@@ -222,6 +222,7 @@ You can also search for Dragon Copilot admin activities by running the `Search-U
 | Deleted role assignment | DeletedRoleAssignment | A role assignment was removed. |
 | Deleted setting | DeletedSetting | A configuration setting was deleted. |
 | Deprovisioned product | DeprovisionedProduct | A product was deprovisioned from an environment. |
+| Installed EHR Connector | InstalledEHRConnector | An EHR connector was installed in a Dragon Copilot environment from a published payload. |
 | Installed device connector | InstalledDeviceConnector | A device connector was installed or upgraded under an EHR connector from a published package. |
 | Installed device connector from package | InstalledDeviceConnectorFromPackage | A device connector was installed or upgraded under an EHR connector from a sideloaded device package. |
 | Listed billing plans | ListedBillingPlans | Billing plans were listed. |
