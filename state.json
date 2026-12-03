@@ -682,9 +682,7 @@
    "updated_at": "2026-11-26T13:33:00Z",
    "failures": 0,
    "missing": false,
-   "recent_pushes": [
-    "735f701a6f5027bb|2026-11-26T15:54:37+00:00"
-   ]
+   "recent_pushes": []
   },
   "purview__data-classification-activity-explorer": {
    "hash": "4d7027c8f8cfadf5869b207a05aa594220d37927fafedaafa4b510ebde097498",
