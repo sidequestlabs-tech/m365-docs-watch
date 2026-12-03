@@ -1,1 +1,28 @@
-[]
+[
+ {
+  "kind": "change",
+  "slug": "defender-endpoint__whats-new-in-microsoft-defender-endpoint",
+  "title": "What's new in Defender for Endpoint",
+  "section": "11. Endpoint forensics — Defender for Endpoint",
+  "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
+  "summary": "New Dec 2026 entries: Linux desktop support and Linux tamper protection audit mode",
+  "old_text": "",
+  "new_text": "Microsoft Defender for Endpoint now extends support to Linux desktops. ... Tamper protection in audit mode for Linux GA",
+  "updated_at": "2026-12-03T13:36:00Z",
+  "detected_at": "2026-12-03T13:56:07+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/defender-endpoint/mde-linux-prerequisites",
+  "found_on": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
+  "section": "11. Endpoint forensics — Defender for Endpoint",
+  "detected_at": "2026-12-03T13:56:07+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/defender-endpoint/tamper-protection-linux-audit-mode",
+  "found_on": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
+  "section": "11. Endpoint forensics — Defender for Endpoint",
+  "detected_at": "2026-12-03T13:56:07+00:00"
+ }
+]
