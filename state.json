@@ -131,9 +131,9 @@
    "recent_pushes": []
   },
   "defender-endpoint__whats-new-in-microsoft-defender-endpoint": {
-   "hash": "a976183ee5d51a85b22400fb1202483c68d08655257e1db3f362e6f5cdfb1448",
-   "ms_date": "2026-11-16T00:00:00Z",
-   "updated_at": "2026-12-04T13:39:00Z",
+   "hash": "5940c0daaa19e303d3f1dcecda6c19cc2158e5a6a0dcd1cd386e91dd97377dd0",
+   "ms_date": "2026-12-04T00:00:00Z",
+   "updated_at": "2026-12-04T18:34:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []

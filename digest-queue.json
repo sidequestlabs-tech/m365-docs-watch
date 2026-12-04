@@ -391,5 +391,24 @@
   "found_on": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
   "section": "11. Endpoint forensics — Defender for Endpoint",
   "detected_at": "2026-12-04T15:56:02+00:00"
+ },
+ {
+  "kind": "change",
+  "slug": "defender-endpoint__whats-new-in-microsoft-defender-endpoint",
+  "title": "What's new in Defender for Endpoint",
+  "section": "11. Endpoint forensics — Defender for Endpoint",
+  "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
+  "summary": "New macOS release row added: Build 101.26102.0009 (GA), version 20.126102.9.0",
+  "old_text": "(none)",
+  "new_text": "| Release - macOS | Build 101.26102.0009 | GA | Release version 20.126102.9.0 released",
+  "updated_at": "2026-12-04T18:34:00Z",
+  "detected_at": "2026-12-04T18:56:25+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-endpoint-releases",
+  "found_on": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
+  "section": "11. Endpoint forensics — Defender for Endpoint",
+  "detected_at": "2026-12-04T18:56:25+00:00"
  }
 ]
