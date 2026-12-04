@@ -24,5 +24,353 @@
   "found_on": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
   "section": "11. Endpoint forensics — Defender for Endpoint",
   "detected_at": "2026-12-03T13:56:07+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/entra/backup/configure-hard-deletion-protection",
+  "found_on": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+  "section": "9. Change feeds & licensing (watch these for *new* things)",
+  "detected_at": "2026-12-04T01:59:29+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/entra/backup/backup-recovery-plans",
+  "found_on": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+  "section": "9. Change feeds & licensing (watch these for *new* things)",
+  "detected_at": "2026-12-04T01:59:29+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/entra/id-governance/guest-lifecycle-policies",
+  "found_on": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+  "section": "9. Change feeds & licensing (watch these for *new* things)",
+  "detected_at": "2026-12-04T01:59:29+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/entra/id-governance/manage-sponsored-guests-my-access",
+  "found_on": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+  "section": "9. Change feeds & licensing (watch these for *new* things)",
+  "detected_at": "2026-12-04T01:59:29+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/entra/id-governance/catalog-access-reviews-access-packages",
+  "found_on": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+  "section": "9. Change feeds & licensing (watch these for *new* things)",
+  "detected_at": "2026-12-04T01:59:29+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-reports",
+  "found_on": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+  "section": "9. Change feeds & licensing (watch these for *new* things)",
+  "detected_at": "2026-12-04T01:59:29+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-how-to-enable-pim-only-mode",
+  "found_on": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+  "section": "9. Change feeds & licensing (watch these for *new* things)",
+  "detected_at": "2026-12-04T01:59:29+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-configure",
+  "found_on": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+  "section": "9. Change feeds & licensing (watch these for *new* things)",
+  "detected_at": "2026-12-04T01:59:29+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/concept-pim-for-app-roles",
+  "found_on": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+  "section": "9. Change feeds & licensing (watch these for *new* things)",
+  "detected_at": "2026-12-04T01:59:29+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/privileged-identity-management-custom-extensions",
+  "found_on": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+  "section": "9. Change feeds & licensing (watch these for *new* things)",
+  "detected_at": "2026-12-04T01:59:29+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-conditional-access-policy-plans",
+  "found_on": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+  "section": "9. Change feeds & licensing (watch these for *new* things)",
+  "detected_at": "2026-12-04T01:59:29+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/entra/id-governance/tenant-governance/governance-relationships",
+  "found_on": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+  "section": "9. Change feeds & licensing (watch these for *new* things)",
+  "detected_at": "2026-12-04T01:59:29+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/entra/id-governance/tenant-governance/how-to-see-monitor-results",
+  "found_on": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+  "section": "9. Change feeds & licensing (watch these for *new* things)",
+  "detected_at": "2026-12-04T01:59:29+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/entra/id-governance/tenant-governance/configuration-deployments",
+  "found_on": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+  "section": "9. Change feeds & licensing (watch these for *new* things)",
+  "detected_at": "2026-12-04T01:59:29+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-multi-tenant",
+  "found_on": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+  "section": "9. Change feeds & licensing (watch these for *new* things)",
+  "detected_at": "2026-12-04T01:59:29+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/entra/identity/conditional-access/policy-require-identity-verification",
+  "found_on": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+  "section": "9. Change feeds & licensing (watch these for *new* things)",
+  "detected_at": "2026-12-04T01:59:29+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/entra/id-governance/how-to-onboard-users-with-identity-verification",
+  "found_on": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+  "section": "9. Change feeds & licensing (watch these for *new* things)",
+  "detected_at": "2026-12-04T01:59:29+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/entra/id-protection/concept-identity-protection-user-experience",
+  "found_on": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+  "section": "9. Change feeds & licensing (watch these for *new* things)",
+  "detected_at": "2026-12-04T01:59:29+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/entra/verified-id/high-assurance",
+  "found_on": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+  "section": "9. Change feeds & licensing (watch these for *new* things)",
+  "detected_at": "2026-12-04T01:59:29+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-account-recovery-enable",
+  "found_on": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+  "section": "9. Change feeds & licensing (watch these for *new* things)",
+  "detected_at": "2026-12-04T01:59:29+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-create-device-access-profile",
+  "found_on": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+  "section": "9. Change feeds & licensing (watch these for *new* things)",
+  "detected_at": "2026-12-04T01:59:29+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/entra/global-secure-access/concept-secure-enterprise-browser",
+  "found_on": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+  "section": "9. Change feeds & licensing (watch these for *new* things)",
+  "detected_at": "2026-12-04T01:59:29+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/entra/global-secure-access/concept-private-access-sign-in-every-time",
+  "found_on": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+  "section": "9. Change feeds & licensing (watch these for *new* things)",
+  "detected_at": "2026-12-04T01:59:29+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/entra/identity-platform/concept-native-authentication",
+  "found_on": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+  "section": "9. Change feeds & licensing (watch these for *new* things)",
+  "detected_at": "2026-12-04T01:59:29+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/entra/external-id/customers/concept-bring-your-own-ux",
+  "found_on": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+  "section": "9. Change feeds & licensing (watch these for *new* things)",
+  "detected_at": "2026-12-04T01:59:29+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/entra/external-id/customers/concept-multifactor-authentication-customers",
+  "found_on": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+  "section": "9. Change feeds & licensing (watch these for *new* things)",
+  "detected_at": "2026-12-04T01:59:29+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/entra/external-id/customers/ai-agent-toolkit-overview",
+  "found_on": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+  "section": "9. Change feeds & licensing (watch these for *new* things)",
+  "detected_at": "2026-12-04T01:59:29+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/entra/identity-platform/reference-credential-management-api",
+  "found_on": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+  "section": "9. Change feeds & licensing (watch these for *new* things)",
+  "detected_at": "2026-12-04T01:59:29+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/entra/identity/users/groups-dynamic-rule-advanced",
+  "found_on": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+  "section": "9. Change feeds & licensing (watch these for *new* things)",
+  "detected_at": "2026-12-04T01:59:29+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/entra/id-governance/lifecycle-workflow-execution-conditions",
+  "found_on": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+  "section": "9. Change feeds & licensing (watch these for *new* things)",
+  "detected_at": "2026-12-04T01:59:29+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/entra/global-secure-access/concept-connectors",
+  "found_on": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+  "section": "9. Change feeds & licensing (watch these for *new* things)",
+  "detected_at": "2026-12-04T01:59:29+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/graph/mcp-server/overview",
+  "found_on": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+  "section": "9. Change feeds & licensing (watch these for *new* things)",
+  "detected_at": "2026-12-04T01:59:29+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/entra/id-governance/dynamic-permissions-overview",
+  "found_on": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+  "section": "9. Change feeds & licensing (watch these for *new* things)",
+  "detected_at": "2026-12-04T01:59:29+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/entra/id-governance/agent-lifecycle-policies",
+  "found_on": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+  "section": "9. Change feeds & licensing (watch these for *new* things)",
+  "detected_at": "2026-12-04T01:59:29+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/entra/identity/app-provisioning/how-to-account-discovery",
+  "found_on": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+  "section": "9. Change feeds & licensing (watch these for *new* things)",
+  "detected_at": "2026-12-04T01:59:29+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-configure-mcp-firewall",
+  "found_on": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+  "section": "9. Change feeds & licensing (watch these for *new* things)",
+  "detected_at": "2026-12-04T01:59:29+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/entra/global-secure-access/concept-ai-agent-discovery",
+  "found_on": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+  "section": "9. Change feeds & licensing (watch these for *new* things)",
+  "detected_at": "2026-12-04T01:59:29+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-configure-cloud-firewall-clients",
+  "found_on": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+  "section": "9. Change feeds & licensing (watch these for *new* things)",
+  "detected_at": "2026-12-04T01:59:29+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-configure-custom-headers",
+  "found_on": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+  "section": "9. Change feeds & licensing (watch these for *new* things)",
+  "detected_at": "2026-12-04T01:59:29+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-sap-integration",
+  "found_on": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+  "section": "9. Change feeds & licensing (watch these for *new* things)",
+  "detected_at": "2026-12-04T01:59:29+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/entra/external-id/user-properties",
+  "found_on": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+  "section": "9. Change feeds & licensing (watch these for *new* things)",
+  "detected_at": "2026-12-04T01:59:29+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-network-content-filtering",
+  "found_on": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+  "section": "9. Change feeds & licensing (watch these for *new* things)",
+  "detected_at": "2026-12-04T01:59:29+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-configure-home-network-support",
+  "found_on": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+  "section": "9. Change feeds & licensing (watch these for *new* things)",
+  "detected_at": "2026-12-04T01:59:29+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/publish-app-gallery",
+  "found_on": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+  "section": "9. Change feeds & licensing (watch these for *new* things)",
+  "detected_at": "2026-12-04T01:59:29+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/entra/id-governance/tenant-governance/related-tenants",
+  "found_on": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+  "section": "9. Change feeds & licensing (watch these for *new* things)",
+  "detected_at": "2026-12-04T01:59:29+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/entra/id-governance/tenant-governance/how-to-create-tenant",
+  "found_on": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+  "section": "9. Change feeds & licensing (watch these for *new* things)",
+  "detected_at": "2026-12-04T01:59:29+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-sap-ac-integration",
+  "found_on": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+  "section": "9. Change feeds & licensing (watch these for *new* things)",
+  "detected_at": "2026-12-04T01:59:29+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/entra/id-protection/concept-identity-protection-unified-risk",
+  "found_on": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+  "section": "9. Change feeds & licensing (watch these for *new* things)",
+  "detected_at": "2026-12-04T01:59:29+00:00"
+ },
+ {
+  "kind": "change",
+  "slug": "roadmap-582559",
+  "title": "M365 Roadmap: Microsoft Purview: Data Loss Prevention - Restrict Cowork grounding on content with pre-classified sensitive info types",
+  "section": "M365 Roadmap",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582559",
+  "summary": "New DLP condition: restrict Cowork grounding on content with pre-classified SITs",
+  "old_text": "",
+  "new_text": "Microsoft Purview Data Loss Prevention (DLP) policies for Microsoft Cowork can now use sensitive information types (SITs) to restrict Cowork from grounding responses on files and emails that contain sensitive data. Admins can add the \"Content contains sensitive information types\" condition to a Copilot & Cowork DLP policy and choose the \"Restrict Copilot from processing content\" action. Content that has already been classified with matching SITs is excluded from Cowork grounding, even when it is not labeled. This does not change the user's access to the content or its discoverability in search",
+  "updated_at": null,
+  "detected_at": "2026-12-04T02:02:11+00:00"
  }
 ]
