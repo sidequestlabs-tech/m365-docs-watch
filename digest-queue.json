@@ -372,5 +372,24 @@
   "new_text": "Microsoft Purview Data Loss Prevention (DLP) policies for Microsoft Cowork can now use sensitive information types (SITs) to restrict Cowork from grounding responses on files and emails that contain sensitive data. Admins can add the \"Content contains sensitive information types\" condition to a Copilot & Cowork DLP policy and choose the \"Restrict Copilot from processing content\" action. Content that has already been classified with matching SITs is excluded from Cowork grounding, even when it is not labeled. This does not change the user's access to the content or its discoverability in search",
   "updated_at": null,
   "detected_at": "2026-12-04T02:02:11+00:00"
+ },
+ {
+  "kind": "change",
+  "slug": "defender-endpoint__whats-new-in-microsoft-defender-endpoint",
+  "title": "What's new in Defender for Endpoint",
+  "section": "11. Endpoint forensics — Defender for Endpoint",
+  "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
+  "summary": "New feature added: Memory scan for Linux (GA) in Defender version 101.26071.0005+",
+  "old_text": "(none)",
+  "new_text": "| Feature | [Memory scan for Linux](linux-preferences#advanced-scan-options) | GA | Memory Scan extends Microsoft Defender for Endpoint protection capabilities on Linux",
+  "updated_at": "2026-12-04T13:39:00Z",
+  "detected_at": "2026-12-04T15:56:02+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/defender-endpoint/linux-preferences",
+  "found_on": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
+  "section": "11. Endpoint forensics — Defender for Endpoint",
+  "detected_at": "2026-12-04T15:56:02+00:00"
  }
 ]
