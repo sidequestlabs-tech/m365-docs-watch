@@ -410,5 +410,17 @@
   "found_on": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
   "section": "11. Endpoint forensics — Defender for Endpoint",
   "detected_at": "2026-12-04T18:56:25+00:00"
+ },
+ {
+  "kind": "change",
+  "slug": "roadmap-582697",
+  "title": "M365 Roadmap: Microsoft Purview: DLP for Copilot Studio agents",
+  "section": "M365 Roadmap",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582697",
+  "summary": "New DLP for Copilot Studio agents (Agents location); preview Jan CY2027, GA Jun CY2027",
+  "old_text": "",
+  "new_text": "Admins can now use Microsoft Purview Data Loss Prevention (DLP) to protect sensitive data in interactions with agents built in Microsoft Copilot Studio. Create a DLP policy for the Agents location, scope it to specific agents, and block sensitive information in user prompts, agent responses, and supported tool calls and tool results. Policy matches and actions appear in DLP alerts and Activity Explorer so admins can investigate activity. GA date: June CY2027 Preview date: January CY2027",
+  "updated_at": null,
+  "detected_at": "2026-12-05T01:05:45+00:00"
  }
 ]
