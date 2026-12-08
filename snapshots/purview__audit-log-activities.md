@@ -590,6 +590,7 @@ The following table lists the Microsoft Fabric activities in Power BI that the M
 | Applied a PostgreSQL database schema | ApplyPostgreSQLDatabaseSchema | Generated when a user applies (plans and executes) a PostgreSQL database schema through the custom PG schema service (pgschema-based ALM flow). The audit log records caller identity, operation result, and the affected PostgreSQL database artifact. |
 | Assign Warehouse Server Alias | AssignWarehouseServerAlias | A workspace administrator assigned a server alias to a Fabric Warehouse workspace. |
 | Automatically bound user credentials to Git | AutoBoundGitCredentials | Automatically bound user credentials to Git. |
+| Blocked artifact as admin | BlockedArtifactAsAdmin | A tenant administrator successfully placed a block on a previously unblocked artifact. |
 | Branch workspace admin profile configured | GitBranchWorkspaceAdminProfileConfigured | Branch workspace admin profile configured. |
 | Branch workspace configured | GitBranchWorkspaceConfigured | Branch workspace configured. |
 | Branched out to a workspace in Git | GitBranchedOut | Branched out to a workspace in Git. |
@@ -673,6 +674,7 @@ The following table lists the Microsoft Fabric activities in Power BI that the M
 | Updated MirroredStorage definition | UpdatedMirroredStorageDefinition | Generated when a user or service principal modifies the mirroring scope of an existing MirroredStorage item, changing which external paths are exposed in OneLake. |
 | Updated an existing outbound IP firewall rule for a workspace. | UpdatedOutboundIpFirewallRule | Updated an existing outbound IP firewall rule for a workspace. |
 | Unassign Warehouse Server Alias | UnassignWarehouseServerAlias | A workspace administrator assigned a server alias to a Fabric Warehouse workspace. |
+| Unblocked artifact as admin | UnblockedArtifactAsAdmin | A tenant administrator successfully removed an existing block from a previously blocked artifact. |
 | Viewed Workspace App | ViewedWorkspaceApp | Viewed Workspace App is generated when a user opens a Power BI workspace app. |
 | Workspace relations retrieved | WorkspaceRelationsRetrieved | Workspace relations retrieved. |
 

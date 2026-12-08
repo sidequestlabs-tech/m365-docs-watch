@@ -17,13 +17,14 @@
    "recent_pushes": []
   },
   "azure__sentinel__data-connectors-reference": {
-   "hash": "303d832ec9d9f8cb038a685ad1b381603f809d29d1d85de97a90ea8a3016c355",
+   "hash": "be4d9818baed4c59e3b09be011658f4523eefa9bea81c407a7ea2574a19d0961",
    "ms_date": "2026-02-05T00:00:00Z",
    "updated_at": "2026-12-05T08:32:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": [
-    "e93f115189bdfbfb|2026-12-07T19:00:25+00:00"
+    "e93f115189bdfbfb|2026-12-07T19:00:25+00:00",
+    "b6264d32057411f9|2026-12-08T18:52:44+00:00"
    ]
   },
   "azure__sentinel__microsoft-sentinel-onboard": {
@@ -35,9 +36,9 @@
    "recent_pushes": []
   },
   "azure__sentinel__move-to-defender": {
-   "hash": "583714321a2d97fd7ba8770ea3470eec67c8742d97e4ed73d72a194c7263cf7c",
+   "hash": "e4ae3c6dd177ee0390072ce74ae900074cfcbdaa9e72b122939627102d9be510",
    "ms_date": "2026-09-10T00:00:00Z",
-   "updated_at": "2026-11-17T08:37:00Z",
+   "updated_at": "2026-12-08T18:41:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -315,9 +316,9 @@
    "recent_pushes": []
   },
   "defender-xdr__whats-new": {
-   "hash": "d1c436ed2f3bfda615c0d795ebdda280a4cad8502cfd82a39ad89a5c22c0ad44",
+   "hash": "477a578a93fdfee12c4317919362d9f7071b49c48f125a9faf2c31a967092510",
    "ms_date": "2026-11-16T00:00:00Z",
-   "updated_at": "2026-11-25T23:34:00Z",
+   "updated_at": "2026-12-08T18:41:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -533,13 +534,14 @@
    "recent_pushes": []
   },
   "purview__audit-log-activities": {
-   "hash": "f708b136e122673e03762baa17bfa78d485c0de6cfaa753aa155c4119f23208d",
+   "hash": "f9c886a0e49890ecc536aec7d8f18e765e32769752183889fec5e2bc7f4654ba",
    "ms_date": "2026-11-03T00:00:00Z",
-   "updated_at": "2026-12-02T18:44:00Z",
+   "updated_at": "2026-12-08T18:34:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": [
-    "2e498d939d135877|2026-12-02T19:48:19+00:00"
+    "2e498d939d135877|2026-12-02T19:48:19+00:00",
+    "2b651cd3fbc31026|2026-12-08T18:52:44+00:00"
    ]
   },
   "purview__audit-log-detailed-properties": {
