@@ -520,7 +520,7 @@
   "purview__audit-copilot": {
    "hash": "133edddc415f37b47880a5f2c997cbb62d268f2f66bfb638820a3d288f7c8c72",
    "ms_date": "2026-08-26T00:00:00Z",
-   "updated_at": "2026-08-26T18:03:00Z",
+   "updated_at": "2026-12-08T23:32:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -528,7 +528,7 @@
   "purview__audit-get-started": {
    "hash": "c03b229a3a2afa1976e9303f5aaffeeb3f25d6451693b8166cb97a2e6034c96f",
    "ms_date": "2026-02-18T00:00:00Z",
-   "updated_at": "2026-09-08T22:34:00Z",
+   "updated_at": "2026-12-08T23:32:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -536,7 +536,7 @@
   "purview__audit-log-activities": {
    "hash": "f9c886a0e49890ecc536aec7d8f18e765e32769752183889fec5e2bc7f4654ba",
    "ms_date": "2026-11-03T00:00:00Z",
-   "updated_at": "2026-12-08T18:34:00Z",
+   "updated_at": "2026-12-08T23:32:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": [
@@ -547,7 +547,7 @@
   "purview__audit-log-detailed-properties": {
    "hash": "5e915eb3f0e39c0dd9b9c9a89c962188046b14ab8d3da1ba39b8c684885cbe2e",
    "ms_date": "2026-02-18T00:00:00Z",
-   "updated_at": "2026-06-11T17:42:00Z",
+   "updated_at": "2026-12-08T23:32:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -555,7 +555,7 @@
   "purview__audit-log-enable-disable": {
    "hash": "0371d1218c09d25e4e2db2546e18cca13218903bb0099a2665a13d0b9b59e8ae",
    "ms_date": "2026-06-19T00:00:00Z",
-   "updated_at": "2026-06-24T22:32:00Z",
+   "updated_at": "2026-12-08T23:32:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -563,7 +563,7 @@
   "purview__audit-log-exchange-properties": {
    "hash": "012a3cdee9c6475966422ad68ebfeef4b256684cf37f5c89c6ccf16d197bd1cb",
    "ms_date": "2026-06-19T00:00:00Z",
-   "updated_at": "2026-06-24T22:32:00Z",
+   "updated_at": "2026-12-08T23:32:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -571,7 +571,7 @@
   "purview__audit-log-export-records": {
    "hash": "9cecb29de8ee4c1a4d62590200fcaf95c23c42b8e8d5e8d9de873cad01a87f63",
    "ms_date": "2026-06-19T00:00:00Z",
-   "updated_at": "2026-06-24T22:32:00Z",
+   "updated_at": "2026-12-08T23:32:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -579,7 +579,7 @@
   "purview__audit-log-identify-email-messages": {
    "hash": "ac25301fe547997d74ce976d8f3b035e56d03e2a617689a038b3b397be5ca2ae",
    "ms_date": "2026-06-19T00:00:00Z",
-   "updated_at": "2026-06-24T22:32:00Z",
+   "updated_at": "2026-12-08T23:32:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -587,7 +587,7 @@
   "purview__audit-log-identify-mailbox-rules": {
    "hash": "83d3bfce3dbb7f8b52404959d8d9c5f70569e6720fe429c6ed0fea4eab22f885",
    "ms_date": "2026-06-19T00:00:00Z",
-   "updated_at": "2026-06-24T22:32:00Z",
+   "updated_at": "2026-12-08T23:32:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -595,7 +595,7 @@
   "purview__audit-log-investigate-accounts": {
    "hash": "a69e3d3d2603d6bee5e977e5ee5596d3b05a2ff81fa2f9ede0811e406e63a2d7",
    "ms_date": "2026-06-19T00:00:00Z",
-   "updated_at": "2026-06-24T22:32:00Z",
+   "updated_at": "2026-12-08T23:32:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -603,7 +603,7 @@
   "purview__audit-log-retention-policies": {
    "hash": "ff94cfae4cf3dc8068e5e26e5f1fd144b06368cb63d1aa733a41f42e50f6feec",
    "ms_date": "2026-06-19T00:00:00Z",
-   "updated_at": "2026-06-24T22:32:00Z",
+   "updated_at": "2026-12-08T23:32:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -611,7 +611,7 @@
   "purview__audit-log-search-deleted-mailbox-items": {
    "hash": "f197a59cd7713975803c557b643fa6d487358149d970f29e3208bb9031998158",
    "ms_date": "2026-06-19T00:00:00Z",
-   "updated_at": "2026-06-24T22:32:00Z",
+   "updated_at": "2026-12-08T23:32:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -619,7 +619,7 @@
   "purview__audit-log-search-email": {
    "hash": "7495aba4d34cd99dec0a808d2f515d16c3144947b12933b2a851bd938ce99a33",
    "ms_date": "2026-03-23T00:00:00Z",
-   "updated_at": "2026-07-14T17:33:00Z",
+   "updated_at": "2026-12-08T23:32:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -627,7 +627,7 @@
   "purview__audit-log-search-script": {
    "hash": "37d112e190b3baca1af542b8cd0d5532abd75a831f3998684b2f81b4f470938b",
    "ms_date": "2026-06-19T00:00:00Z",
-   "updated_at": "2026-06-24T22:32:00Z",
+   "updated_at": "2026-12-08T23:32:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -635,7 +635,7 @@
   "purview__audit-log-sharing": {
    "hash": "ad73d8477bcf5e01ad83bdacf21390719b0bd45e0eb7a93665b2050f4b115bdb",
    "ms_date": "2026-06-19T00:00:00Z",
-   "updated_at": "2026-06-25T22:34:00Z",
+   "updated_at": "2026-12-08T23:32:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -643,7 +643,7 @@
   "purview__audit-mailboxes": {
    "hash": "ef09b93a251ac4ac1011360389e912855faa7b7e52f7fc689342c0ccf08ce582",
    "ms_date": "2026-06-19T00:00:00Z",
-   "updated_at": "2026-08-22T07:33:00Z",
+   "updated_at": "2026-12-08T23:32:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -651,7 +651,7 @@
   "purview__audit-search": {
    "hash": "676791d149500d4b742d53ba2489c940ec630dd7304bdf5942cd1c3ef85e4a74",
    "ms_date": "2026-06-19T00:00:00Z",
-   "updated_at": "2026-07-14T17:33:00Z",
+   "updated_at": "2026-12-08T23:32:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -659,7 +659,7 @@
   "purview__audit-solutions-overview": {
    "hash": "7d3d16c97d8ba6c71cf57ab0c8320230e6ff1572ceebde8b293ea6acfc05d4bd",
    "ms_date": "2026-05-18T00:00:00Z",
-   "updated_at": "2026-07-08T17:35:00Z",
+   "updated_at": "2026-12-08T23:32:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -667,7 +667,7 @@
   "purview__audit-supported-services": {
    "hash": "f4e77fbe44e2767ae91346075a6aae4fb7d8b6759bd16518e54f8e8fe265491a",
    "ms_date": "2026-02-18T00:00:00Z",
-   "updated_at": "2026-06-11T17:42:00Z",
+   "updated_at": "2026-12-08T23:32:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -675,7 +675,7 @@
   "purview__audit-teams-audit-log-events": {
    "hash": "15efa9792b1207103f0c5ee8603d0afa7c73041bfcd5d495566504a7d0120249",
    "ms_date": "2026-03-30T00:00:00Z",
-   "updated_at": "2026-06-11T17:42:00Z",
+   "updated_at": "2026-12-08T23:32:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -683,7 +683,7 @@
   "purview__communication-compliance": {
    "hash": "2b03afaeff85fd1e0a39bbb224e2af0af4716cb38273aee2c51044d7df8dd0e8",
    "ms_date": "2025-02-27T00:00:00Z",
-   "updated_at": "2026-11-26T13:33:00Z",
+   "updated_at": "2026-12-08T23:32:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -691,7 +691,7 @@
   "purview__data-classification-activity-explorer": {
    "hash": "4d7027c8f8cfadf5869b207a05aa594220d37927fafedaafa4b510ebde097498",
    "ms_date": "2026-07-22T00:00:00Z",
-   "updated_at": "2026-09-29T22:33:00Z",
+   "updated_at": "2026-12-08T23:32:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -699,7 +699,7 @@
   "purview__data-security-investigations": {
    "hash": "4cb65e8469f50eaed9ca14314c105dcf598ff26fec1051e87580ea4ee7f1ebb8",
    "ms_date": "2026-06-22T00:00:00Z",
-   "updated_at": "2026-09-24T07:33:00Z",
+   "updated_at": "2026-12-08T23:32:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -707,7 +707,7 @@
   "purview__edisc": {
    "hash": "7f71438c7afa6b31c697f7e1c44b94197a67244fb79874dfd74103b0287ec5c7",
    "ms_date": "2026-06-29T00:00:00Z",
-   "updated_at": "2026-10-15T07:32:00Z",
+   "updated_at": "2026-12-08T23:32:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -715,7 +715,7 @@
   "purview__edisc-cases-manage": {
    "hash": "fd0bd90b8febf6d11f6f656c1c348236289a55496e53b9fb7739115d2fc6c0e2",
    "ms_date": "2026-09-19T00:00:00Z",
-   "updated_at": "2026-09-22T12:33:00Z",
+   "updated_at": "2026-12-08T23:32:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -723,7 +723,7 @@
   "purview__edisc-condition-builder": {
    "hash": "4ec2c976a278084baa11d99b442f70b90d69939db464f98a522a3e9928996133",
    "ms_date": "2026-06-19T00:00:00Z",
-   "updated_at": "2026-06-25T17:34:00Z",
+   "updated_at": "2026-12-08T23:32:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -731,7 +731,7 @@
   "purview__edisc-get-started": {
    "hash": "18c4649e911cb41d3ed263a4b60d6adb0422d1e940264bed77b071a82053f527",
    "ms_date": "2026-04-01T00:00:00Z",
-   "updated_at": "2026-06-11T17:42:00Z",
+   "updated_at": "2026-12-08T23:32:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -739,7 +739,7 @@
   "purview__edisc-hold-create": {
    "hash": "89fea0280ec34cf774bd81a80fe6ceec862219b74b43ecfaaa9778c2c7f67f38",
    "ms_date": "2026-06-19T00:00:00Z",
-   "updated_at": "2026-06-25T17:34:00Z",
+   "updated_at": "2026-12-08T23:32:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -747,7 +747,7 @@
   "purview__edisc-hold-types-mailboxes": {
    "hash": "c90fc943734d2fe9338a7eb13df9f535d8298babf50e8467010212e4fde7f78f",
    "ms_date": "2026-06-23T00:00:00Z",
-   "updated_at": "2026-06-25T17:34:00Z",
+   "updated_at": "2026-12-08T23:32:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -755,7 +755,7 @@
   "purview__edisc-keyword-query-language": {
    "hash": "4a870aa448955f23d509ba653dfe3a20e746fdda94be6a32b7a0c872a5f53fa1",
    "ms_date": "2025-03-11T00:00:00Z",
-   "updated_at": "2026-06-11T17:42:00Z",
+   "updated_at": "2026-12-08T23:32:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -763,7 +763,7 @@
   "purview__edisc-permissions": {
    "hash": "73cf1726ea2f7d0dcc57c3e8581dfd1758655497ec13df2f6169787305306781",
    "ms_date": "2026-09-18T00:00:00Z",
-   "updated_at": "2026-09-18T12:34:00Z",
+   "updated_at": "2026-12-08T23:32:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -771,7 +771,7 @@
   "purview__edisc-ref-audit-log": {
    "hash": "345bbcd73a37f72fcb4da6cd80d0f13929b8744bc45ee1e939a8261875ab92da",
    "ms_date": "2026-06-19T00:00:00Z",
-   "updated_at": "2026-06-25T17:34:00Z",
+   "updated_at": "2026-12-08T23:32:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -779,7 +779,7 @@
   "purview__edisc-ref-limits": {
    "hash": "180a98c108483efcd0bc00b972d412e34c5d8d9ec0d5dfc45080c30b52c20f2f",
    "ms_date": "2026-06-08T00:00:00Z",
-   "updated_at": "2026-06-11T17:42:00Z",
+   "updated_at": "2026-12-08T23:32:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -787,7 +787,7 @@
   "purview__edisc-ref-partially-indexed-items": {
    "hash": "c02926f75ee7a18fcef57d3d1a5822c76983808875b3bfc61f49846cda279aaa",
    "ms_date": "2026-06-23T00:00:00Z",
-   "updated_at": "2026-06-23T22:32:00Z",
+   "updated_at": "2026-12-08T23:32:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -795,7 +795,7 @@
   "purview__edisc-review-set-export": {
    "hash": "cb1f5703b2808c4c24f807156faefc2d8f72d9fdfc49da857b3c36e696bd52c8",
    "ms_date": "2026-06-29T00:00:00Z",
-   "updated_at": "2026-06-29T22:33:00Z",
+   "updated_at": "2026-12-08T23:32:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -803,7 +803,7 @@
   "purview__edisc-review-set-manage": {
    "hash": "a0edd3ecb8502a9067a663e0524d0f50600812b6a544fc94c8615faa8bdf3cab",
    "ms_date": "2026-04-02T00:00:00Z",
-   "updated_at": "2026-06-11T17:42:00Z",
+   "updated_at": "2026-12-08T23:32:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -811,7 +811,7 @@
   "purview__edisc-search-export": {
    "hash": "7d49a522aa3ac9e00e1775bbcca7459183159289d7d471aee19538150e02a171",
    "ms_date": "2026-06-23T00:00:00Z",
-   "updated_at": "2026-10-15T12:34:00Z",
+   "updated_at": "2026-12-08T23:32:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -819,7 +819,7 @@
   "purview__edisc-search-query": {
    "hash": "13c2009c5367b36c881111b7ee24303f1ac362bd312f15e2bf9b92e2a2dfc4f7",
    "ms_date": "2026-09-19T00:00:00Z",
-   "updated_at": "2026-09-22T12:33:00Z",
+   "updated_at": "2026-12-08T23:32:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -827,7 +827,7 @@
   "purview__edisc-search-results": {
    "hash": "83393dae056a6432badb607bfca96a66181bc2200d350095afe893d23f52f0e4",
    "ms_date": "2026-06-29T00:00:00Z",
-   "updated_at": "2026-06-29T22:33:00Z",
+   "updated_at": "2026-12-08T23:32:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -835,7 +835,7 @@
   "purview__edisc-settings-export": {
    "hash": "b0932e5a3007355a425c8a53779b30936cc25effc4e9f9535b58a554f2ba56f4",
    "ms_date": "2026-06-19T00:00:00Z",
-   "updated_at": "2026-06-29T22:33:00Z",
+   "updated_at": "2026-12-08T23:32:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -843,7 +843,7 @@
   "purview__insider-risk-management": {
    "hash": "f169462d3353faaa639c4a8d6fc5a7bcf56a7ea54379bb9c2fc35e15bdc16de6",
    "ms_date": "2026-06-26T00:00:00Z",
-   "updated_at": "2026-06-26T22:34:00Z",
+   "updated_at": "2026-12-08T23:32:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -851,7 +851,7 @@
   "purview__insider-risk-management-activities": {
    "hash": "eb89bf900aebe203afc8294e1488b83a68e10f65d2a5efdb3431be88426e52ee",
    "ms_date": "2026-11-03T00:00:00Z",
-   "updated_at": "2026-11-09T18:36:00Z",
+   "updated_at": "2026-12-08T23:32:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -859,7 +859,7 @@
   "purview__insider-risk-management-audit-log": {
    "hash": "afc4bc0ae8754f46413e03f5527e8c4e5a47bb1bd3d0ee5f761462ae82e1732f",
    "ms_date": "2025-02-18T00:00:00Z",
-   "updated_at": "2026-06-01T22:33:00Z",
+   "updated_at": "2026-12-08T23:32:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -867,7 +867,7 @@
   "purview__insider-risk-management-forensic-evidence": {
    "hash": "cfb586b8257e347b08f7f168e3727debe3cda07864deab176d72d07e1c638906",
    "ms_date": "2026-11-03T00:00:00Z",
-   "updated_at": "2026-11-03T18:32:00Z",
+   "updated_at": "2026-12-08T23:32:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -875,7 +875,7 @@
   "purview__insider-risk-management-settings": {
    "hash": "6605721be4ae76742656b3c8708a6352529bd826dc52071635f510e3b9b019a6",
    "ms_date": "2025-02-27T00:00:00Z",
-   "updated_at": "2025-11-18T22:10:00Z",
+   "updated_at": "2026-12-08T23:32:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -883,7 +883,7 @@
   "purview__retention": {
    "hash": "0de61c5780d78da32bfd7701b8915f979222c47e929fa99f3304c299366a4d0b",
    "ms_date": "2026-07-22T00:00:00Z",
-   "updated_at": "2026-07-23T17:35:00Z",
+   "updated_at": "2026-12-08T23:32:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -891,7 +891,7 @@
   "purview__whats-new": {
    "hash": "89e3464705f71f12e1218718283f4702394ab1b7c5b436df8570cbb572e8070e",
    "ms_date": "2026-10-16T00:00:00Z",
-   "updated_at": "2026-10-20T07:33:00Z",
+   "updated_at": "2026-12-08T23:32:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -3391,6 +3391,7 @@
   "581793",
   "581794",
   "581795",
+  "581796",
   "581797",
   "581798",
   "581799",
