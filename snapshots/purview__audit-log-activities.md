@@ -1519,9 +1519,9 @@ The following table lists the activities in People Skills (Viva) that are logged
 | Added skill from learning | SkillAddedFromLearning | Generated when the system adds a skill inferred from learning activity. |
 | Added user skill | UserSkillAdded | Generated when a user adds a skill to their own profile. |
 | Applied external bulk tag | ExternalBulkTagApplied | Generated when a third-party application applies bulk content tags via the service-to-service (S2S) API. |
-| Changed inferencing setting | InferencingToggleChanged | Generated when the E3/E5 inferencing toggle status changes. |
+| Changed skills inferencing setting | SkillsInferencingToggleChanged | Generated when the E3/E5 inferencing toggle status changes. |
 | Completed tenant offboarding | TenantOffboardCompleted | Generated when tenant offboarding completes and all tenant data has been deleted. |
-| Deactivated tenant auto-on | TenantAutoOnDeactivated | Generated when the auto-on tenant setting is deactivated by the system. |
+| Deactivated tenant auto-on | TenantAutoOnDeactivated | Generated when a tenant administrator turns off auto-on for the tenant. |
 | Deleted custom skills | CustomSkillsDeleted | Generated when a tenant administrator deletes custom skills from the tenant library. |
 | Deleted external skills | ExternalSkillsDeleted | Generated when a third-party application deletes previously ingested skills data. |
 | Deleted graph skills | GraphSkillsDeleted | Generated when a tenant administrator removes graph-based skills from the tenant library. |
