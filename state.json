@@ -329,9 +329,7 @@
    "updated_at": "2026-12-03T23:37:00Z",
    "failures": 0,
    "missing": false,
-   "recent_pushes": [
-    "1c962390a6d7fe3b|2026-12-04T01:59:29+00:00"
-   ]
+   "recent_pushes": []
   },
   "entra__identity__monitoring-health__concept-audit-logs": {
    "hash": "46e81ab9a3a48259228e65a2969c9dd1d4d41f17231402ed73339b3f5e4af11a",
