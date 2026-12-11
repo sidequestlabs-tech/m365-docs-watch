@@ -36,10 +36,14 @@ Investigate and act on alerts in Insider Risk Management by following these step
 
    Tip
 
-   If **Content preview (preview)** is available for the content within the alert, you can review relevant files from SharePoint, Exchange, and OneDrive for Business in Activity explorer to identify false positives, confirm that sensitive data is present, and quickly decide whether the alert warrants escalation.
+   If **Content preview** is available for the content within the alert, you can review relevant files from SharePoint, Exchange, and OneDrive for Business in Activity explorer to identify false positives, confirm that sensitive data is present, and quickly decide whether the alert warrants escalation.
 4. **Act on the alert**. You can either confirm and [create a case for an alert](insider-risk-management-activities#create-a-case-for-an-alert) or dismiss and resolve the alert.
 
 You can triage alerts by going to the **Alert details** page for an alert in either dashboard. On the **Alert details** page, you can review information about the alert. You can confirm the alert and create a new case, confirm the alert and add to an existing case, or dismiss the alert.
+
+Note
+
+You can also classify an alert as **True Positive**, **False Positive**, or **Benign Positive** to record the outcome of your review.
 
 The **Alert details** page also includes the current status for the alert and the alert risk severity level, listed as *High*, *Medium*, or *Low*. The severity level might increase or decrease over time if you don't triage the alert. For false positives, you can select multiple alerts and dismiss them in bulk by selecting **Dismiss alerts**.
 
@@ -61,7 +65,7 @@ Tip
 
 You can also use the [standalone version of Microsoft Security Copilot to investigate Insider Risk Management, Microsoft Purview Data Loss Prevention (DLP), and Microsoft Defender XDR alerts](copilot-in-purview-promptbooks).
 
-## Alerts (preview)
+## Alerts
 
 The new unified alert experience combines the Triage Agent and classic alert dashboards into a single alerts list page. This unified view lets you manage both classic and agent-triaged alerts from one location, making it easier to investigate and act on alerts without toggling between dashboards.
 
@@ -80,13 +84,13 @@ The following changes apply to the unified alert experience:
 - The ability to toggle between the Triage Agent and classic alert dashboards is no longer available. Both alert types appear in a single unified view.
 - The classic and new alert experiences will both be available for at least 60 days. After August 31, only the unified experience will be supported.
 
-To access the unified alert experience, select the **Alerts (preview)** tab in the left navigation of the Insider Risk Management solution.
+To access the unified alert experience, select the **Alerts** tab in the left navigation of the Insider Risk Management solution.
 
-### System-generated notes for alerts (preview)
+### System-generated notes for alerts
 
 In the unified alert experience, system-generated notes are automatically added to alerts when there's a change in alert status, a change in the assigned user, or closure of an alert. These notes appear in the **Notes** tab within the alert details panel, helping analysts and investigators stay up to date with all activity on an alert without needing to manually track changes. Some system-generated notes might not appear for activity prior to July 1. For information about system-generated notes for cases, see [Case notes](insider-risk-management-cases#manage-case-notes).
 
-### Alert notes (preview)
+### Alert notes
 
 Analysts and investigators can add and view notes directly on alerts within the Purview portal.
 
@@ -96,13 +100,13 @@ Important
 - Notes can't be edited or deleted at this time.
 - There's no sync between alert notes in Insider Risk Management and Microsoft Defender.
 
-### User profile details (preview)
+### User profile details
 
 In the unified alert experience, you can view expanded user profile details directly from an alert. The expanded user profile aggregates all Insider Risk Management user signals into a unified view, making it easier to understand complete user risk at a glance.
 
 To access expanded user profile details:
 
-1. Select **Alerts (preview)** in the left navigation.
+1. Select **Alerts** in the left navigation.
 2. Select an alert.
 3. Scroll down to **User details**.
 4. Select **View user details**.
@@ -128,11 +132,11 @@ When pseudo-anonymization is enabled, the expanded user profile details aren't v
 
 For more information about user profile details, see [View user details](insider-risk-management-users#view-user-details).
 
-## Use Spotlight to prioritize alerts (preview)
+## Use Spotlight to prioritize alerts
 
 Note
 
-Alert Spotlight will be removed in the unified alert experience (preview) on August 31, 2026. To prioritize alerts in the new experience, use the **Needs Attention** filter for agent-triaged alerts instead.
+Alert Spotlight will be removed in the unified alert experience on August 31, 2026. To prioritize alerts in the new experience, use the **Needs Attention** filter for agent-triaged alerts instead.
 
 The alert **Spotlight** on the **Alerts** dashboard helps you prioritize alerts to triage. Every generated alert has a risk score, a list of activities performed, tags, and triggers. Alert spotlighting uses this information to determine if an alert is spotlighted.
 
@@ -157,9 +161,9 @@ When you enable the [Triage Agent in Insider Risk Management](copilot-in-purview
 
 You can customize the dashboard columns and filter alerts triaged by the agent by priority, date, alert status, or alert scope. To view the Triage Agent dashboard, select **Triage Agent** at the top of the dashboard page.
 
-Select an alert to display the Agent summary and overview details for the alert. Select **View details** to view details for the alert and for access to the details sections like the risk factors, risk pattern narratives (preview), the Activity explorer, and more.
+Select an alert to display the Agent summary and overview details for the alert. Select **View details** to view details for the alert and for access to the details sections like the risk factors, risk pattern narratives, the Activity explorer, and more.
 
-If you disagree with the **Agent categorization**, select **Is this incorrect?** (preview) to provide feedback on why the categorization is incorrect.
+If you disagree with the **Agent categorization**, select **Is this incorrect?** to provide feedback on why the categorization is incorrect.
 
 Important
 
@@ -172,10 +176,10 @@ For an overview of how alerts provide details, context, and related content for 
 The **Agent summary** section in the **Alert details** page is only available when selecting an alert from the [Triage Agent in Insider Risk Management](copilot-in-purview-triage-irm-agent-get-started) dashboard. Agent summary information includes details on the categorization for the alert and details about the associated risks used in the triage process. This view provides you with the following information:
 
 - **Agent categorization**: Alerts are categorized as **Needs attention** or **Less urgent**.
-- **User info**: Provides the **Alert history**, **Title**, **Organization** and **Last working date** for the user. Select the tile to view additional details (preview).
-- **Risk patterns**: Provides a narrative summary of each risk associated with the alert (preview).
+- **User info**: Provides the **Alert history**, **Title**, **Organization** and **Last working date** for the user. Select the tile to view additional details.
+- **Risk patterns**: Provides a narrative summary of each risk associated with the alert.
 
-Select the narrative summary (preview) for each listed risk to review the following details:
+Select the narrative summary for each listed risk to review the following details:
 
 - **Summary**: Each risk pattern includes a narrative summary detailing the risky activity, the sensitive data involved, and the affected files.
 - **Actors**: The device involved in the alert and the client IP address, if available.
@@ -230,6 +234,7 @@ To narrow the alerts shown on the dashboard, follow these steps:
    | **Activity that generated the alert** | Displays the top potentially risky activity and policy match during the activity evaluation period that leads to the alert. This value can update over time. |
    | **Alert dismissal reason** | The reason for dismissing the alert. |
    | **Assigned to** | The admin that the alert is assigned to for triaging (if assigned). |
+   | **Classification** | Filters alerts by their classification: *Not set*, *True Positive*, *False Positive*, or *Benign Positive*. |
    | **Policy** | The name of the policy. |
    | **Risk factors** | The risk factors that help determine how risky a user's activity might be. The possible values are *Cumulative exfiltration activities*, *Activities include priority content*, *Sequence activities*, *Activities include unallowed domains*, *Member of a priority user group*, and *Potential high impact user*. |
    | **Severity** | The user's risk severity level. The options are *High*, *Medium*, and *Low*. |
@@ -320,11 +325,11 @@ Users can access Activity explorer in the alert management area when their organ
 
 The **Activity explorer** tab is available for alerts in both dashboard views. It provides risk investigators and analysts with a comprehensive analytics tool that provides detailed information about alerts. With the Activity explorer, reviewers can quickly review a timeline of detected potentially risky activity and identify and filter all risk activities associated with alerts.
 
-#### Content preview (preview)
+#### Content preview
 
-For supported activities, investigators can preview related content directly within Activity explorer to quickly validate risk without creating a case. Content preview (preview) enables early triage by helping investigators determine whether an activity contains sensitive data, represents a false positive, or requires escalation to a full investigation. Content preview is supported for activities that involve accessing or transmitting content.
+For supported activities, investigators can preview related content directly within Activity explorer to quickly validate risk without creating a case. Content preview enables early triage by helping investigators determine whether an activity contains sensitive data, represents a false positive, or requires escalation to a full investigation. Content preview is supported for activities that involve accessing or transmitting content.
 
-##### Supported Content preview (preview) activities
+##### Supported Content preview activities
 
 Content preview is supported for activities that involve accessing or transmitting content, including:
 
@@ -332,7 +337,7 @@ Content preview is supported for activities that involve accessing or transmitti
 - **Exchange**: Email sent (hygiene events), Data loss prevention rule matches
 - **OneDrive for Business**: File accessed, file download, full file sync download
 
-##### Limitations of Content preview (preview)
+##### Limitations of Content preview
 
 Content preview isn't supported for activities that represent state changes, permission changes, deletions, or signal-only events. Examples include:
 
@@ -397,7 +402,7 @@ Both dashboard views provide the **User activity** tab for alerts. It's one of t
 
 1. **Case actions**: The case action toolbar provides options for resolving the case. When viewing a case, you can resolve the case, send an email notice to the user, or escalate the case for a data or user investigation.
 2. **Risk activity chronology**: The full chronology of all risk alerts associated with the case, including all the details available in the corresponding alert bubble.
-3. **Filters and sorting (preview)**:
+3. **Filters and sorting**:
 
    - **Risk category**: Filter activities by the following risk categories: *Activities with risk scores > 15 (unless in a sequence)* and *Sequence activities*.
    - **Activity Type**: Filter activities by the following types: *Access*, *Deletion*, *Collection*, *Exfiltration*, *Infiltration*, *Obfuscation*, *Security*, *Custom Indicator*, *Defense Evasion*, *Privilege Escalation*, *Communication Risk*, *User Compromise Risk*, and *AI Usage*.
@@ -470,7 +475,7 @@ Alert risk severity levels are:
 - **Medium severity**: The potentially risky activities and indicators for the alert pose a moderate risk. The associated risk activities are moderate, frequent, and have some correlation to other risk factors.
 - **Low severity**: The potentially risky activities and indicators for the alert pose a minor risk. The associated risk activities are minor, more infrequent, and don't correlate to other significant risk factors.
 
-### Dismiss multiple alerts (preview)
+### Dismiss multiple alerts
 
 To save triage time, analysts and investigators can dismiss multiple alerts at once. With the **Dismiss alerts** command bar option, you can select one or more alerts with a *Needs review* status on the dashboard and quickly dismiss these alerts as benign. You can select up to 400 alerts to dismiss at one time.
 
@@ -546,7 +551,7 @@ Create a case for an alert to investigate potentially risky activity. You must b
 4. On the **Alerts dashboard**, select the alert you want to confirm and create a new case for.
 5. On the **Alerts details pane**, select **Actions** > **Confirm alerts & create case**.
 6. In the **Confirm alert and create insider risk case** dialog box, enter a name for the case, select users to add as contributors, and add comments as applicable. Comments automatically add to the case as a case note.
-7. To download the content for the case, select **Create case with content download on** (preview). After you reach the content download limit, you can still create cases, but you must leave the box unchecked. If you don't enable content download when you create the case, you can enable downloads when the case is active.
+7. To download the content for the case, select **Create case with content download on**. After you reach the content download limit, you can still create cases, but you must leave the box unchecked. If you don't enable content download when you create the case, you can enable downloads when the case is active.
 8. Select **Create case** to create a new case.
 
 After you create the case, investigators and analysts can manage and act on the case. For more information, see the [Insider Risk Management case](insider-risk-management-cases) article.

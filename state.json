@@ -849,12 +849,14 @@
    "recent_pushes": []
   },
   "purview__insider-risk-management-activities": {
-   "hash": "eb89bf900aebe203afc8294e1488b83a68e10f65d2a5efdb3431be88426e52ee",
-   "ms_date": "2026-11-03T00:00:00Z",
-   "updated_at": "2026-12-08T23:32:00Z",
+   "hash": "9ab8cb5777dac96ade236abfa2c8f9c6204bb71c947be2d63c3fd49397c33d3d",
+   "ms_date": "2026-12-10T00:00:00Z",
+   "updated_at": "2026-12-10T23:34:00Z",
    "failures": 0,
    "missing": false,
-   "recent_pushes": []
+   "recent_pushes": [
+    "a3360efb4a306b1e|2026-12-11T01:14:33+00:00"
+   ]
   },
   "purview__insider-risk-management-audit-log": {
    "hash": "afc4bc0ae8754f46413e03f5527e8c4e5a47bb1bd3d0ee5f761462ae82e1732f",
@@ -3421,9 +3423,11 @@
   "582050",
   "582052",
   "582054",
+  "582056",
   "582057",
   "582068",
   "582069",
+  "582070",
   "582071",
   "582072",
   "582103",
@@ -3462,9 +3466,14 @@
   "582705",
   "582706",
   "582831",
+  "582960",
   "582978",
   "582983",
+  "583086",
+  "583087",
   "583106",
+  "583107",
+  "583170",
   "68688",
   "80239",
   "89975",
