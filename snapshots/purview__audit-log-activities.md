@@ -2449,3 +2449,29 @@ The following table lists the Fabric admin activities for enabling and disabling
 | --- | --- | --- |
 | Enabled external data shares bypass on the workspace | ExternalDataSharesBypassForWorkspaceEnabled | Admin allowed External Data Shares to access data in workspaces where inbound public network access is restricted. |
 | Disabled external data shares bypass on the workspace | ExternalDataSharesBypassForWorkspaceDisabled | Admin blocked External Data Shares from accessing data in workspaces where inbound public network access is restricted. |
+
+## IQPlaybook activities
+
+The following table lists the activities for IQPlaybook sections, groups, contexts, and section role assignments. For more information, see the [Microsoft IQ documentation](/en-us/microsoft-iq/).
+
+| Friendly name | Operation | Description |
+| --- | --- | --- |
+| Read IQPlaybook section | ReadIQPlaybookSection | GET: Read a section's description and the visible items directly under it. |
+| Read IQPlaybook group | ReadIQPlaybookSectionGroup | GET: Read a group, or list the groups in a section. |
+| Created or updated IQPlaybook group | UpsertIQPlaybookSectionGroup | PUT: Create a group or update its description. |
+| Renamed IQPlaybook group | RenameIQPlaybookSectionGroup | PUT: Rename a group within its section. |
+| Reordered IQPlaybook groups | ReorderIQPlaybookSectionGroups | PATCH: Change the order of the groups in a section. |
+| Deleted IQPlaybook group | DeleteIQPlaybookSectionGroup | DELETE: Delete a group and all the context in it. |
+| Created or replaced IQPlaybook context | UpsertIQPlaybookContext | PUT: Add context or replace existing context. This can be an uploaded package or a reference. |
+| Read IQPlaybook context | ReadIQPlaybookContext | GET: Read context, and its content if requested. |
+| Downloaded IQPlaybook context | DownloadIQPlaybookContext | GET: Download context as a ZIP package. It's logged only after the download finishes. |
+| Updated IQPlaybook context summary | UpdateIQPlaybookContextSummary | PATCH: Update only the summary of context. |
+| Deleted IQPlaybook context | DeleteIQPlaybookContext | DELETE: Delete context and all related data stored for it. |
+| Uploaded IQPlaybook reference context | UploadIQPlaybookContext | POST: Add a reference to a source, such as Work IQ or Foundry IQ, as context. |
+| Read IQPlaybook section role assignments | ReadIQPlaybookSectionRoleAssignments | GET: List the User and Curator roles assigned directly on a section. |
+| Created IQPlaybook section role assignment | CreateIQPlaybookSectionRoleAssignment | POST: Give a user or group a role on a section. |
+| Updated IQPlaybook section role assignment | UpdateIQPlaybookSectionRoleAssignment | PATCH: Change a user's or group's role on a section. |
+| Deleted IQPlaybook section role assignment | DeleteIQPlaybookSectionRoleAssignment | DELETE: Remove a user's or group's role from a section. |
+| Created or updated IQPlaybook section | UpsertIQPlaybookSection | PUT: Create a section or update its description. |
+| Renamed IQPlaybook section | RenameIQPlaybookSection | PUT: Rename a section. |
+| Deleted IQPlaybook section | DeleteIQPlaybookSection | DELETE: Delete a section, and optionally everything under it. |

@@ -117,6 +117,7 @@ The following REST example uses the [`Workspaces - Update`](../fundamentals/azur
 It also ensures that data is immediately removed after 30 days and is nonrecoverable.
 
 ```
+REST
 PATCH https://management.azure.com/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}?api-version={apiVersion}
 Authorization: Bearer {accessToken}
 Content-Type: application/json
@@ -370,6 +371,7 @@ You can use either PUT or PATCH, with the following difference:
 - The **PATCH** API doesn't change the `retentionInDays` or `totalRetentionInDays` values if you don't specify values.
 
 ```
+REST
 PATCH https://management.azure.com/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/tables/{tableName}?api-version={apiVersion}
 Authorization: Bearer {accessToken}
 Content-Type: application/json
@@ -553,6 +555,7 @@ Azure PowerShell cmdlets use the Azure Resource Manager endpoint from the curren
 The following REST example uses the [`Tables - Get`](../fundamentals/azure-monitor-rest-api-index#op-logs-tables) REST API operation. It retrieves a table's retention settings.
 
 ```
+REST
 GET https://management.azure.com/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/tables/{tableName}?api-version={apiVersion}
 Authorization: Bearer {accessToken}
 ```
@@ -560,6 +563,7 @@ Authorization: Bearer {accessToken}
 The following REST example uses the [`Tables - List By Workspace`](../fundamentals/azure-monitor-rest-api-index#op-logs-tables) REST API operation. It retrieves retention settings for all tables in the workspace.
 
 ```
+REST
 GET https://management.azure.com/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.OperationalInsights/workspaces/{workspaceName}/tables?api-version={apiVersion}
 Authorization: Bearer {accessToken}
 ```
@@ -584,6 +588,7 @@ Tables related to Application Insights resources also keep data for 90 days at n
 - `AppAvailabilityResults`
 - `AppBrowserTimings`
 - `AppDependencies`
+- `AppGenAIContent`
 - `AppExceptions`
 - `AppEvents`
 - `AppMetrics`
