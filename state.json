@@ -40,7 +40,7 @@
   "azure__sentinel__move-to-defender": {
    "hash": "e4ae3c6dd177ee0390072ce74ae900074cfcbdaa9e72b122939627102d9be510",
    "ms_date": "2026-09-10T00:00:00Z",
-   "updated_at": "2026-12-08T18:41:00Z",
+   "updated_at": "2026-12-14T08:35:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -72,7 +72,7 @@
   "defender-endpoint__automated-investigations": {
    "hash": "a6754368f89b9028f9f5a60855eadf17ca61c012176f2c4409c448deefd8db20",
    "ms_date": "2026-07-02T00:00:00Z",
-   "updated_at": "2026-12-05T08:32:00Z",
+   "updated_at": "2026-12-14T08:35:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -88,7 +88,7 @@
   "defender-endpoint__investigate-machines": {
    "hash": "9ed2460542aa597206ef410e8cd8fe872d36fe30a48c6fd6e3268184668a38ad",
    "ms_date": "2026-07-23T00:00:00Z",
-   "updated_at": "2026-12-05T08:32:00Z",
+   "updated_at": "2026-12-14T08:35:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -96,7 +96,7 @@
   "defender-endpoint__live-response": {
    "hash": "ca05d5e1ccef989824c66de8de2755add6de5ba6c8c3ad2180cfbdef44d56e37",
    "ms_date": "2026-07-28T00:00:00Z",
-   "updated_at": "2026-12-05T08:32:00Z",
+   "updated_at": "2026-12-14T08:35:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -104,7 +104,7 @@
   "defender-endpoint__live-response-command-examples": {
    "hash": "49724f368d5017fc89803343c640f9294120b6d6cd4411de6f663b73b7a834e3",
    "ms_date": "2025-01-24T00:00:00Z",
-   "updated_at": "2026-12-05T08:32:00Z",
+   "updated_at": "2026-12-14T08:35:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -120,7 +120,7 @@
   "defender-endpoint__respond-file-alerts": {
    "hash": "953fe88e8b338c6f6e7eb3cb8a6bd3e948020dee4c5aedae5facdaab51d17a88",
    "ms_date": "2026-07-02T00:00:00Z",
-   "updated_at": "2026-12-05T08:32:00Z",
+   "updated_at": "2026-12-14T08:35:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -128,7 +128,7 @@
   "defender-endpoint__respond-machine-alerts": {
    "hash": "50bd98fd687e7a8639d64a15e671b5a69370e10d58236414b62efa0520a17aec",
    "ms_date": "2026-07-23T00:00:00Z",
-   "updated_at": "2026-12-05T08:32:00Z",
+   "updated_at": "2026-12-14T08:35:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -144,7 +144,7 @@
   "defender-xdr__advanced-hunting-aadsignineventsbeta-table": {
    "hash": "de0ad2d387f4c2ac15de9958635b078c307999bd4af17ae9c2c1ecf1a021cce2",
    "ms_date": "2026-07-27T00:00:00Z",
-   "updated_at": "2026-12-05T08:32:00Z",
+   "updated_at": "2026-12-14T08:35:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -152,7 +152,7 @@
   "defender-xdr__advanced-hunting-cloudappevents-table": {
    "hash": "88b9924fb0652281ab48d3777abd588ad903d188be4140d55cc0fc32e4229531",
    "ms_date": "2025-05-15T00:00:00Z",
-   "updated_at": "2026-12-05T08:32:00Z",
+   "updated_at": "2026-12-14T08:35:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -160,7 +160,7 @@
   "defender-xdr__advanced-hunting-deviceevents-table": {
    "hash": "24f991f71975008927f87b3bcefbf4b4484594a877f9098e4559c4ce29bf1d15",
    "ms_date": "2025-03-28T00:00:00Z",
-   "updated_at": "2026-12-05T08:32:00Z",
+   "updated_at": "2026-12-14T08:35:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -168,7 +168,7 @@
   "defender-xdr__advanced-hunting-devicefilecertificateinfo-table": {
    "hash": "cf4b64ca881d3f6dd83a79bf647e0e075e2af2d2f8b5cb847f70be3fde521a94",
    "ms_date": "2025-03-28T00:00:00Z",
-   "updated_at": "2026-12-05T08:32:00Z",
+   "updated_at": "2026-12-14T08:35:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -176,7 +176,7 @@
   "defender-xdr__advanced-hunting-devicefileevents-table": {
    "hash": "d2054fc5bd8ed54b5d8f181f5d6519edd67e588fc949382abd8e8e472f7da7ed",
    "ms_date": "2025-03-28T00:00:00Z",
-   "updated_at": "2026-12-05T08:32:00Z",
+   "updated_at": "2026-12-14T08:35:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -184,7 +184,7 @@
   "defender-xdr__advanced-hunting-deviceimageloadevents-table": {
    "hash": "0cd5f49ad180948c15a89ed84838196c303cf4270d7e12f6771ac0bdb060170c",
    "ms_date": "2025-03-28T00:00:00Z",
-   "updated_at": "2026-12-05T08:32:00Z",
+   "updated_at": "2026-12-14T08:35:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -192,7 +192,7 @@
   "defender-xdr__advanced-hunting-deviceinfo-table": {
    "hash": "45db9e9b44db80ac751e9463809da1ef478b66d8bf6e9cc6a662938d8dec44ad",
    "ms_date": "2026-07-27T00:00:00Z",
-   "updated_at": "2026-12-05T08:32:00Z",
+   "updated_at": "2026-12-14T08:35:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -200,7 +200,7 @@
   "defender-xdr__advanced-hunting-devicelogonevents-table": {
    "hash": "bd7a50e965fbc1a8b871bc3a94e79d1bc9a0e371f92338dff9014f7785b84698",
    "ms_date": "2026-08-24T00:00:00Z",
-   "updated_at": "2026-12-05T08:32:00Z",
+   "updated_at": "2026-12-14T08:35:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -216,7 +216,7 @@
   "defender-xdr__advanced-hunting-deviceprocessevents-table": {
    "hash": "36b7e29539bbf9e7c27d75545782cb9a05a9f0bdece1eed0e9a1abd6e90ecdfc",
    "ms_date": "2026-08-07T00:00:00Z",
-   "updated_at": "2026-12-05T08:32:00Z",
+   "updated_at": "2026-12-14T08:35:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -224,7 +224,7 @@
   "defender-xdr__advanced-hunting-deviceregistryevents-table": {
    "hash": "ecf13d0f8002bf61636b40d0ecd72f021ccf0d8a7684b431fc3604610efa7f42",
    "ms_date": "2025-03-28T00:00:00Z",
-   "updated_at": "2026-12-05T08:32:00Z",
+   "updated_at": "2026-12-14T08:35:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -248,7 +248,7 @@
   "defender-xdr__advanced-hunting-graphapiauditevents-table": {
    "hash": "4140dec9d59699cfd161d7d5390ecd6cd5302afc9e009c53c3f2c2dadaa5d7c5",
    "ms_date": "2026-07-27T00:00:00Z",
-   "updated_at": "2026-12-05T08:32:00Z",
+   "updated_at": "2026-12-14T08:35:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -264,7 +264,7 @@
   "defender-xdr__advanced-hunting-limits": {
    "hash": "8b4a62c7d88ba32e9938d1252173a8b615c6c198a246971bf0f81ea144786240",
    "ms_date": "2026-07-02T00:00:00Z",
-   "updated_at": "2026-12-05T08:32:00Z",
+   "updated_at": "2026-12-14T08:35:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -272,7 +272,7 @@
   "defender-xdr__advanced-hunting-oauthappinfo-table": {
    "hash": "f6a2287a4916634ed53c68e4becf50f9bad2741a698b18765e9b5996652a399d",
    "ms_date": "2026-08-04T00:00:00Z",
-   "updated_at": "2026-12-05T08:32:00Z",
+   "updated_at": "2026-12-14T08:35:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -288,7 +288,7 @@
   "defender-xdr__advanced-hunting-schema-tables": {
    "hash": "c44cb4d07f80bca68d625e27a453d231710e7a59836e3066aec24b2eed42f855",
    "ms_date": "2026-11-09T00:00:00Z",
-   "updated_at": "2026-12-05T08:32:00Z",
+   "updated_at": "2026-12-14T08:35:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -296,7 +296,7 @@
   "defender-xdr__advanced-hunting-urlclickevents-table": {
    "hash": "fa1bca3db1f7de16128cdc6fa123cc4ef748ddf4b788495db7283f17ab488d0c",
    "ms_date": "2026-06-04T00:00:00Z",
-   "updated_at": "2026-12-05T08:32:00Z",
+   "updated_at": "2026-12-14T08:35:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
