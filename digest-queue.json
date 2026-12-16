@@ -10,5 +10,24 @@
   "new_text": "Organizations can securely deploy AI agents to access and interact with Dataverse data by using enterprise‑managed Microsoft Entra agent identities. This feature enables Entra agent applications to be provisioned as Dataverse agent application users with dedicated, least‑privileged security roles based on their intended capabilities. This feature ensures agents have only the access required to perform tasks autonomously or on behalf of users. By using identity‑based role assignment and full auditing of agent‑driven actions, organizations can enforce security and compliance policies across both",
   "updated_at": null,
   "detected_at": "2026-12-16T01:00:00+00:00"
+ },
+ {
+  "kind": "change",
+  "slug": "defender-xdr__advanced-hunting-schema-tables",
+  "title": "Advanced hunting schema tables",
+  "section": "5. Defender XDR — Advanced Hunting (Kusto KQL)",
+  "url": "https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-schema-tables",
+  "summary": "DisruptionAndResponseEvents table now also covers predictive shielding and action request outcomes",
+  "old_text": "[Automatic attack disruption](automatic-attack-disruption) events in Microsoft Defender XDR",
+  "new_text": "[Automatic attack disruption](automatic-attack-disruption) and predictive shielding events, including blocked activity, policy updates and the outcomes of action requests (Preview)",
+  "updated_at": "2026-12-16T13:37:00Z",
+  "detected_at": "2026-12-16T16:44:11+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-disruptionandresponseevents-table",
+  "found_on": "https://learn.microsoft.com/en-us/defender-xdr/whats-new",
+  "section": "9. Change feeds & licensing (watch these for *new* things)",
+  "detected_at": "2026-12-16T16:44:11+00:00"
  }
 ]

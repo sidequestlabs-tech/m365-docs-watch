@@ -72,7 +72,7 @@ The following reference lists all the tables in the schema. Each table name link
 | **[DeviceTvmSoftwareInventory](advanced-hunting-devicetvmsoftwareinventory-table)** | Inventory of software installed on devices, including their version information and end-of-support status |
 | **[DeviceTvmSoftwareVulnerabilities](advanced-hunting-devicetvmsoftwarevulnerabilities-table)** | Software vulnerabilities found on devices and the list of available security updates that address each vulnerability |
 | **[DeviceTvmSoftwareVulnerabilitiesKB](advanced-hunting-devicetvmsoftwarevulnerabilitieskb-table)** | Knowledge base of publicly disclosed vulnerabilities, including whether exploit code is publicly available |
-| **[DisruptionAndResponseEvents](advanced-hunting-disruptionandresponseevents-table)** (Preview) | [Automatic attack disruption](automatic-attack-disruption) events in Microsoft Defender XDR |
+| **[DisruptionAndResponseEvents](advanced-hunting-disruptionandresponseevents-table)** (Preview) | [Automatic attack disruption](automatic-attack-disruption) and predictive shielding events, including blocked activity, policy updates and the outcomes of action requests (Preview) |
 | **[EmailAttachmentInfo](advanced-hunting-emailattachmentinfo-table)** | Information about files attached to emails |
 | **[EmailEvents](advanced-hunting-emailevents-table)** | Microsoft 365 email events, including email delivery and blocking events |
 | **[EmailPostDeliveryEvents](advanced-hunting-emailpostdeliveryevents-table)** | Security events that occur post-delivery, after Microsoft 365 delivers the emails to the recipient mailbox |

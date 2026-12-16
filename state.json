@@ -123,12 +123,14 @@
    "recent_pushes": []
   },
   "defender-endpoint__respond-machine-alerts": {
-   "hash": "50bd98fd687e7a8639d64a15e671b5a69370e10d58236414b62efa0520a17aec",
+   "hash": "afac1513f9e8fbfec2aaf16425f2991dddc7ace998d70dab46f95e6f6ba21ed2",
    "ms_date": "2026-07-23T00:00:00Z",
-   "updated_at": "2026-12-14T08:35:00Z",
+   "updated_at": "2026-12-16T13:37:00Z",
    "failures": 0,
    "missing": false,
-   "recent_pushes": []
+   "recent_pushes": [
+    "4a3e5e9a34143f8a|2026-12-16T16:44:11+00:00"
+   ]
   },
   "defender-endpoint__whats-new-in-microsoft-defender-endpoint": {
    "hash": "5940c0daaa19e303d3f1dcecda6c19cc2158e5a6a0dcd1cd386e91dd97377dd0",
@@ -283,9 +285,9 @@
    "recent_pushes": []
   },
   "defender-xdr__advanced-hunting-schema-tables": {
-   "hash": "c44cb4d07f80bca68d625e27a453d231710e7a59836e3066aec24b2eed42f855",
-   "ms_date": "2026-11-09T00:00:00Z",
-   "updated_at": "2026-12-14T08:35:00Z",
+   "hash": "a3cb1a7b61ae265ca4e47e9ea2682128a8cad4ac70f64a2be365042683e44c8b",
+   "ms_date": "2026-12-13T00:00:00Z",
+   "updated_at": "2026-12-16T13:37:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -315,12 +317,14 @@
    "recent_pushes": []
   },
   "defender-xdr__whats-new": {
-   "hash": "477a578a93fdfee12c4317919362d9f7071b49c48f125a9faf2c31a967092510",
-   "ms_date": "2026-11-16T00:00:00Z",
-   "updated_at": "2026-12-08T18:41:00Z",
+   "hash": "eb5405852803ffcb6ac14e207f66de432a0637b92d7e40cb887a8f21962b7606",
+   "ms_date": "2026-12-13T00:00:00Z",
+   "updated_at": "2026-12-16T13:37:00Z",
    "failures": 0,
    "missing": false,
-   "recent_pushes": []
+   "recent_pushes": [
+    "2bba70cd6aa15d81|2026-12-16T16:44:11+00:00"
+   ]
   },
   "entra__fundamentals__whats-new": {
    "hash": "52f168f67215405baf64915ea831b6a2e1cbb4a98c71e160ae8da1104b4fbdc8",

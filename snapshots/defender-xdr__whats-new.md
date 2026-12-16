@@ -14,6 +14,10 @@ For more information on what's new with other Microsoft Defender security produc
 
 You can also get product updates and important notifications through the [message center](https://admin.microsoft.com/Adminportal/Home#/MessageCenter).
 
+## December 2026
+
+- (Preview) The [DisruptionAndResponseEvents](advanced-hunting-disruptionandresponseevents-table) table in advanced hunting now records the outcome of each automatic attack disruption action request (succeeded, failed or skipped) and links it to the alert that triggered the action. New columns include `AlertId` and `FailureReason`.
+
 ## November 2026
 
 - **Domain filter in device inventory portal**: You can now filter devices by their Active Directory domain in the device inventory. This makes it easier to narrow the inventory to devices belonging to a specific domain for investigation and device management. For more information, see [Device inventory field and filter reference](/en-us/defender-endpoint/device-inventory-field-reference#filters-reference).
