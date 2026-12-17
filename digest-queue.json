@@ -62,5 +62,36 @@
   "found_on": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
   "section": "11. Endpoint forensics — Defender for Endpoint",
   "detected_at": "2026-12-16T23:46:24+00:00"
+ },
+ {
+  "kind": "change",
+  "slug": "defender-xdr__advanced-hunting-overview",
+  "title": "Advanced hunting overview",
+  "section": "5. Defender XDR — Advanced Hunting (Kusto KQL)",
+  "url": "https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-overview",
+  "summary": "Adds link to custom vulnerability rules (Preview) and predictive shielding mention",
+  "old_text": "",
+  "new_text": "You can also [create custom vulnerability rules](create-custom-vulnerability-rules) (Preview) to identify vulnerable devices and processes.",
+  "updated_at": "2026-12-17T18:35:00Z",
+  "detected_at": "2026-12-17T19:31:54+00:00"
+ },
+ {
+  "kind": "change",
+  "slug": "defender-endpoint__respond-machine-alerts",
+  "title": "Take response actions on a device",
+  "section": "11. Endpoint forensics — Defender for Endpoint",
+  "url": "https://learn.microsoft.com/en-us/defender-endpoint/respond-machine-alerts",
+  "summary": "New section: Application Attack Path Shielding (predictive shielding, Preview)",
+  "old_text": "",
+  "new_text": "## Application Attack Path Shielding - predictive shielding (Preview)",
+  "updated_at": "2026-12-17T13:34:00Z",
+  "detected_at": "2026-12-17T19:31:54+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/defender-endpoint/network-protection-linux",
+  "found_on": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
+  "section": "11. Endpoint forensics — Defender for Endpoint",
+  "detected_at": "2026-12-17T19:31:54+00:00"
  }
 ]

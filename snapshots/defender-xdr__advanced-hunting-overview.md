@@ -8,6 +8,8 @@ Advanced hunting supports two modes: guided and advanced. Use [guided mode](adva
 
 You can use the same threat hunting queries to build custom detection rules. These rules run automatically to check for and then respond to suspected breach activity, misconfigured machines, and other findings.
 
+You can also [create custom vulnerability rules](create-custom-vulnerability-rules) (Preview) to identify vulnerable devices and processes. Defender can use the identified vulnerabilities for [predictive shielding](shield-predict-threats) during an active attack.
+
 Advanced hunting supports queries that check a broader data set coming from:
 
 - Microsoft Defender for Endpoint

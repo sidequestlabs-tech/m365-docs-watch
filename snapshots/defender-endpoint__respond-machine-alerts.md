@@ -515,6 +515,14 @@ After the action is applied, you can view the action impact in the incident grap
 
 To view the current status of the Safeboot hardening action and other actions, see [Track the action status in the Activities tab (Preview)](/en-us/defender-xdr/autoad-results#track-the-action-status-in-the-activities-tab-preview).
 
+## Application Attack Path Shielding - predictive shielding (Preview)
+
+As part of the [predictive shielding](/en-us/defender-xdr/shield-predict-threats) (Preview) feature, Defender for Endpoint automatically applies Application Attack Path Shielding. The action blocks communication from a compromised device to a specific vulnerable process on a network-reachable target. It protects against exploitation of critical or custom vulnerabilities while leaving other connections unaffected.
+
+After the action is applied, you can view its impact in the incident graph and track it in the Action center. You can also investigate with advanced hunting. For more information, see [Manage predictive shielding actions](/en-us/defender-xdr/shield-predict-threats-manage).
+
+To view the current status of Application Attack Path Shielding and other actions, see [Track the action status in the Activities tab (Preview)](/en-us/defender-xdr/autoad-results#track-the-action-status-in-the-activities-tab-preview).
+
 ## Consult a threat expert
 
 You can consult a Microsoft threat expert for more insights about a compromised or potentially compromised device. Microsoft Threat Experts work with you directly from the Defender portal for a timely and accurate response. Experts help you understand complex threats, targeted attack alerts, and threat intelligence shown on your portal dashboard.

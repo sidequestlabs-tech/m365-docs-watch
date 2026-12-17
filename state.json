@@ -123,9 +123,9 @@
    "recent_pushes": []
   },
   "defender-endpoint__respond-machine-alerts": {
-   "hash": "afac1513f9e8fbfec2aaf16425f2991dddc7ace998d70dab46f95e6f6ba21ed2",
-   "ms_date": "2026-07-23T00:00:00Z",
-   "updated_at": "2026-12-16T13:37:00Z",
+   "hash": "43735fe89822a84805a410a4547af8117b0e66dd8f3ab436f1dabfed9085a371",
+   "ms_date": "2026-12-16T00:00:00Z",
+   "updated_at": "2026-12-17T13:34:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": [
@@ -133,12 +133,14 @@
    ]
   },
   "defender-endpoint__whats-new-in-microsoft-defender-endpoint": {
-   "hash": "a12445f82c6f82d099bfd25564e84dd1bcf57b4f8c925dca7befbfe0a83e3e77",
+   "hash": "46290795c50033a666945b6f252bd9b0b450fbefac4e597da30899cc128b60e6",
    "ms_date": "2026-12-04T00:00:00Z",
-   "updated_at": "2026-12-16T18:39:00Z",
+   "updated_at": "2026-12-17T13:34:00Z",
    "failures": 0,
    "missing": false,
-   "recent_pushes": []
+   "recent_pushes": [
+    "c99242bddb803a55|2026-12-17T19:31:54+00:00"
+   ]
   },
   "defender-xdr__advanced-hunting-aadsignineventsbeta-table": {
    "hash": "de0ad2d387f4c2ac15de9958635b078c307999bd4af17ae9c2c1ecf1a021cce2",
@@ -277,9 +279,9 @@
    "recent_pushes": []
   },
   "defender-xdr__advanced-hunting-overview": {
-   "hash": "c6983f510cdf5cbe3c4ba30f81dd3dbdb5f7aac9804629ae64289f86c46b168a",
-   "ms_date": "2026-11-09T00:00:00Z",
-   "updated_at": "2026-12-05T08:32:00Z",
+   "hash": "259b189875825604ade792b0cbeed1be117f0aa18e370630bb18962e284b36a4",
+   "ms_date": "2026-12-16T00:00:00Z",
+   "updated_at": "2026-12-17T18:35:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
