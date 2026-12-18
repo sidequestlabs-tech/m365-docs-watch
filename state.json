@@ -395,7 +395,7 @@
   "exchange__security-and-compliance__recoverable-items-folder__recoverable-items-folder": {
    "hash": "a368e4aecdeeef10d68ebd8c57c9589e5f036e31427c7f148fe7ce1b6e012c92",
    "ms_date": "2026-09-25T00:00:00Z",
-   "updated_at": "2026-10-22T23:33:00Z",
+   "updated_at": "2026-12-18T00:44:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
@@ -856,9 +856,7 @@
    "updated_at": "2026-12-10T23:34:00Z",
    "failures": 0,
    "missing": false,
-   "recent_pushes": [
-    "a3360efb4a306b1e|2026-12-11T01:14:33+00:00"
-   ]
+   "recent_pushes": []
   },
   "purview__insider-risk-management-audit-log": {
    "hash": "afc4bc0ae8754f46413e03f5527e8c4e5a47bb1bd3d0ee5f761462ae82e1732f",
