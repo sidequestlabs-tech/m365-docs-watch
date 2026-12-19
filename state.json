@@ -6,9 +6,7 @@
    "updated_at": "2026-12-11T23:12:00Z",
    "failures": 0,
    "missing": false,
-   "recent_pushes": [
-    "b696a866ebf535bf|2026-12-12T01:14:15+00:00"
-   ]
+   "recent_pushes": []
   },
   "azure__azure-monitor__reference__tables__officeactivity": {
    "hash": "5f5f18fd1ccacf728ba9b7bda8769880941a588919ffd1d2d8441127de4d58a4",
@@ -542,9 +540,7 @@
    "updated_at": "2026-12-11T23:34:00Z",
    "failures": 0,
    "missing": false,
-   "recent_pushes": [
-    "3f61f0083587318f|2026-12-12T01:14:15+00:00"
-   ]
+   "recent_pushes": []
   },
   "purview__audit-log-detailed-properties": {
    "hash": "5e915eb3f0e39c0dd9b9c9a89c962188046b14ab8d3da1ba39b8c684885cbe2e",
@@ -2789,6 +2785,7 @@
   "573619",
   "573620",
   "573621",
+  "573622",
   "573623",
   "573624",
   "573625",
@@ -3508,7 +3505,10 @@
   "583106",
   "583107",
   "583170",
+  "583236",
   "583238",
+  "583361",
+  "583626",
   "68688",
   "80239",
   "89975",
