@@ -41,12 +41,14 @@
    "recent_pushes": []
   },
   "azure__sentinel__whats-new": {
-   "hash": "d36b46cb54d9d93310814d7bd93a9fed04ec9dc3abdc279db1d81bd3925fd590",
-   "ms_date": "2026-11-16T00:00:00Z",
-   "updated_at": "2026-11-17T18:34:00Z",
+   "hash": "6e0da1df3d45bfaadeb9fdc39ba7617ceea65f2b9c39887c5c5af8a1fb1e8329",
+   "ms_date": "2026-12-21T00:00:00Z",
+   "updated_at": "2026-12-21T18:34:00Z",
    "failures": 0,
    "missing": false,
-   "recent_pushes": []
+   "recent_pushes": [
+    "b99c5f715c583e1e|2026-12-21T22:23:46+00:00"
+   ]
   },
   "defender-endpoint__api__collect-investigation-package": {
    "hash": "fc463defb014a21536b65d1513a680bfa9851e06111cb6a1d1ae213040fd6d8f",
