@@ -1,1 +1,14 @@
-[]
+[
+ {
+  "kind": "change",
+  "slug": "defender-endpoint__whats-new-in-microsoft-defender-endpoint",
+  "title": "What's new in Defender for Endpoint",
+  "section": "11. Endpoint forensics — Defender for Endpoint",
+  "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
+  "summary": "New Remote Registry Hardening preview feature added to What's new table",
+  "old_text": "(none)",
+  "new_text": "Remote Registry Hardening | Preview | Predictive shielding can now block remote registry save operations on Windows devices at risk of credential theft.",
+  "updated_at": "2026-12-21T13:34:00Z",
+  "detected_at": "2026-12-21T14:20:28+00:00"
+ }
+]
