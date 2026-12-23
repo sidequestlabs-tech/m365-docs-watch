@@ -24,5 +24,17 @@
   "found_on": "https://learn.microsoft.com/en-us/azure/sentinel/whats-new",
   "section": "9. Change feeds & licensing (watch these for *new* things)",
   "detected_at": "2026-12-21T22:23:46+00:00"
+ },
+ {
+  "kind": "change",
+  "slug": "roadmap-583635",
+  "title": "M365 Roadmap: Microsoft Purview: Data Loss Prevention for Microsoft Cowork",
+  "section": "M365 Roadmap",
+  "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583635",
+  "summary": "DLP expands to Microsoft Cowork with GA date January CY2027",
+  "old_text": "",
+  "new_text": "Microsoft Purview Data Loss Prevention (DLP) is expanding to Microsoft Cowork, allowing data security admins to use a single policy across Microsoft 365 Copilot and Cowork. This integration helps protect sensitive AI interactions by: Preventing the use of labeled knowledge sources Blocking prompts that contain supported sensitive information types Restricting sensitive prompts from being sent to Bing for web search GA date: January CY2027",
+  "updated_at": null,
+  "detected_at": "2026-12-23T01:06:08+00:00"
  }
 ]
