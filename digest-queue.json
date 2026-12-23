@@ -36,5 +36,17 @@
   "new_text": "Microsoft Purview Data Loss Prevention (DLP) is expanding to Microsoft Cowork, allowing data security admins to use a single policy across Microsoft 365 Copilot and Cowork. This integration helps protect sensitive AI interactions by: Preventing the use of labeled knowledge sources Blocking prompts that contain supported sensitive information types Restricting sensitive prompts from being sent to Bing for web search GA date: January CY2027",
   "updated_at": null,
   "detected_at": "2026-12-23T01:06:08+00:00"
+ },
+ {
+  "kind": "change",
+  "slug": "purview__insider-risk-management-audit-log",
+  "title": "Insider risk audit log",
+  "section": "3. Insider Risk & other Purview investigation tools",
+  "url": "https://learn.microsoft.com/en-us/purview/insider-risk-management-audit-log",
+  "summary": "UI location wording: 'top-right area' changed to 'left area' for audit log link",
+  "old_text": "in the top-right area of any Insider Risk Management tab",
+  "new_text": "in the left area of any Insider Risk Management tab",
+  "updated_at": "2026-12-23T08:36:00Z",
+  "detected_at": "2026-12-23T09:36:34+00:00"
  }
 ]

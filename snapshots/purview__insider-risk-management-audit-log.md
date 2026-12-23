@@ -35,7 +35,7 @@ Get started with Microsoft Security Copilot to explore new ways to work smarter 
 
 ## View activity in the insider risk audit log
 
-To view feature activity detected for Insider Risk Management, go to the **Insider risk audit log** link in the top-right area of any Insider Risk Management tab. By default, you see the following information displayed for Insider Risk Management activities:
+To view feature activity detected for Insider Risk Management, go to the **Insider risk audit log** link in the left area of any Insider Risk Management tab. By default, you see the following information displayed for Insider Risk Management activities:
 
 - **Activity:** A description of the identified risk activity taken within the Insider Risk Management solution by a user.
 - **Category:** The area or item where the identified risk activity was performed. For example, you see *Policies* as the category when policy change activities were performed.
