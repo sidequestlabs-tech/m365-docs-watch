@@ -129,7 +129,6 @@
    "failures": 0,
    "missing": false,
    "recent_pushes": [
-    "4a3e5e9a34143f8a|2026-12-16T16:44:11+00:00",
     "78374b7483c9b7ce|2026-12-21T14:20:28+00:00"
    ]
   },
@@ -325,9 +324,7 @@
    "updated_at": "2026-12-16T13:37:00Z",
    "failures": 0,
    "missing": false,
-   "recent_pushes": [
-    "2bba70cd6aa15d81|2026-12-16T16:44:11+00:00"
-   ]
+   "recent_pushes": []
   },
   "entra__fundamentals__whats-new": {
    "hash": "52f168f67215405baf64915ea831b6a2e1cbb4a98c71e160ae8da1104b4fbdc8",
