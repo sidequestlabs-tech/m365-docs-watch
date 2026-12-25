@@ -94,7 +94,6 @@ The following reference lists all the tables in the schema. Each table name link
 | **[MessagePostDeliveryEvents](advanced-hunting-messagepostdeliveryevents-table)** | Security events that occurred after the delivery of a Microsoft Teams message in your organization |
 | **[MessageUrlInfo](advanced-hunting-messageurlinfo-table)** | URLs sent through Microsoft Teams messages in your organization |
 | **[OAuthAppInfo](advanced-hunting-oauthappinfo-table)** (Preview) | Microsoft 365-connected OAuth applications registered with Microsoft Entra ID and available in the Defender for Cloud Apps app governance capability |
-| **[SOCHealth](advanced-hunting-sochealth-table)** (Preview) | Health records from supported Microsoft Defender workloads, currently the execution health of actions and playbooks, including failures and their reasons |
 | **[UrlClickEvents](advanced-hunting-urlclickevents-table)** | Safe Links clicks from email messages, Teams, and Office 365 apps |
 
 ## Related topics
