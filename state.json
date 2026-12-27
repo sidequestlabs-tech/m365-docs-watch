@@ -285,9 +285,9 @@
    "recent_pushes": []
   },
   "defender-xdr__advanced-hunting-schema-tables": {
-   "hash": "a3cb1a7b61ae265ca4e47e9ea2682128a8cad4ac70f64a2be365042683e44c8b",
-   "ms_date": "2026-12-13T00:00:00Z",
-   "updated_at": "2026-12-24T23:37:00Z",
+   "hash": "e2d23bd1e8476315d3a2399e551e1a41bc4cce6b424c6af4d560301b6e25aa0d",
+   "ms_date": "2026-12-27T00:00:00Z",
+   "updated_at": "2026-12-27T13:36:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": [
@@ -319,9 +319,9 @@
    "recent_pushes": []
   },
   "defender-xdr__whats-new": {
-   "hash": "eb5405852803ffcb6ac14e207f66de432a0637b92d7e40cb887a8f21962b7606",
-   "ms_date": "2026-12-13T00:00:00Z",
-   "updated_at": "2026-12-24T23:37:00Z",
+   "hash": "1120b58a1e8a7400c3bb31d04c68dbb8355a2378a2ac9d5b955aa4d2e79585ea",
+   "ms_date": "2026-12-27T00:00:00Z",
+   "updated_at": "2026-12-27T13:36:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": [
@@ -537,12 +537,14 @@
    "recent_pushes": []
   },
   "purview__audit-log-activities": {
-   "hash": "9601bcf295d477e190ca574541b58314f7973777b342b93acf9a1a55ab9b9192",
-   "ms_date": "2026-11-03T00:00:00Z",
-   "updated_at": "2026-12-11T23:34:00Z",
+   "hash": "85737a9c5a5c4213b4abccc2bf10b375c5a5e8895ab7edecfa42ffeb28ad6a8b",
+   "ms_date": "2026-12-27T00:00:00Z",
+   "updated_at": "2026-12-27T13:34:00Z",
    "failures": 0,
    "missing": false,
-   "recent_pushes": []
+   "recent_pushes": [
+    "0acacb56e4b0f418|2026-12-27T19:26:56+00:00"
+   ]
   },
   "purview__audit-log-detailed-properties": {
    "hash": "5e915eb3f0e39c0dd9b9c9a89c962188046b14ab8d3da1ba39b8c684885cbe2e",

@@ -1150,16 +1150,22 @@ The following table lists automation activities for Microsoft Defender XDR recor
 
 | Friendly name | Operation | Description |
 | --- | --- | --- |
-| Created a generated playbook | GeneratedPlaybookCreated | A user created a generated playbook. |
+| Triggered an action or a playbook | ActionTriggered | Microsoft Defender XDR accepted a request to run an action, a generated playbook, or an Azure Logic Apps playbook. This event doesn't indicate successful execution. |
+| Approved an action | ActionApproved | A user approved a pending request to run an action. |
+| Rejected an action | ActionRejected | A user rejected a pending request to run an action. |
 | Created an automation rule | AutomationRuleCreated | A user created an automation rule. |
-| Deactivated a generated playbook | GeneratedPlaybookInactive | A user deactivated a generated playbook. |
-| Deactivated an automation rule | AutomationRuleInactive | A user deactivated an automation rule. |
-| Edited a generated playbook | GeneratedPlaybookEdited | A user edited a generated playbook. |
 | Edited an automation rule | AutomationRuleEdited | A user edited an automation rule. |
-| Activated a generated playbook | GeneratedPlaybookActivated | A user activated a generated playbook. |
 | Activated an automation rule | AutomationRuleActivated | A user activated an automation rule. |
-| Removed a generated playbook | GeneratedPlaybookRemoved | A user removed a generated playbook. |
+| Deactivated an automation rule | AutomationRuleInactive | A user deactivated an automation rule. |
 | Removed an automation rule | AutomationRuleRemoved | A user removed an automation rule. |
+| Created a generated playbook | GeneratedPlaybookCreated | A user created a generated playbook. |
+| Edited a generated playbook | GeneratedPlaybookEdited | A user edited a generated playbook. |
+| Activated a generated playbook | GeneratedPlaybookActivated | A user activated a generated playbook. |
+| Deactivated a generated playbook | GeneratedPlaybookInactive | A user deactivated a generated playbook. |
+| Removed a generated playbook | GeneratedPlaybookRemoved | A user removed a generated playbook. |
+| Created an integration | IntegrationCreated | A user created an integration. |
+| Edited an integration | IntegrationEdited | A user edited an integration. |
+| Removed an integration | IntegrationRemoved | A user removed an integration. |
 
 ## Microsoft Defender XDR case management activities
 

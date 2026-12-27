@@ -86,5 +86,43 @@
   "new_text": "(none)",
   "updated_at": "2026-12-24T23:37:00Z",
   "detected_at": "2026-12-25T01:05:17+00:00"
+ },
+ {
+  "kind": "change",
+  "slug": "defender-xdr__advanced-hunting-schema-tables",
+  "title": "Advanced hunting schema tables",
+  "section": "5. Defender XDR — Advanced Hunting (Kusto KQL)",
+  "url": "https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-schema-tables",
+  "summary": "New SOCHealth table (Preview) added to Advanced hunting schema (repeat of a recent change)",
+  "old_text": "(none)",
+  "new_text": "| **[SOCHealth](advanced-hunting-sochealth-table)** (Preview) | Health records from supported Microsoft Defender workloads, currently the execution health of actions and playbooks, including failures and their reasons |",
+  "updated_at": "2026-12-27T13:36:00Z",
+  "detected_at": "2026-12-27T19:26:56+00:00"
+ },
+ {
+  "kind": "change",
+  "slug": "defender-xdr__whats-new",
+  "title": "What's new in Defender XDR",
+  "section": "9. Change feeds & licensing (watch these for *new* things)",
+  "url": "https://learn.microsoft.com/en-us/defender-xdr/whats-new",
+  "summary": "New SOCHealth advanced hunting table (Preview) added for automation health (repeat of a recent change)",
+  "old_text": "(none)",
+  "new_text": "The new [SOCHealth](advanced-hunting-sochealth-table) table in advanced hunting brings health records from supported Microsoft Defender workloads into one place.",
+  "updated_at": "2026-12-27T13:36:00Z",
+  "detected_at": "2026-12-27T19:26:56+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-sochealth-table",
+  "found_on": "https://learn.microsoft.com/en-us/defender-xdr/whats-new",
+  "section": "9. Change feeds & licensing (watch these for *new* things)",
+  "detected_at": "2026-12-27T19:26:56+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/defender-xdr/sochealth-overview",
+  "found_on": "https://learn.microsoft.com/en-us/defender-xdr/whats-new",
+  "section": "9. Change feeds & licensing (watch these for *new* things)",
+  "detected_at": "2026-12-27T19:26:56+00:00"
  }
 ]
