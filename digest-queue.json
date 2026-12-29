@@ -1,1 +1,14 @@
-[]
+[
+ {
+  "kind": "change",
+  "slug": "defender-endpoint__whats-new-in-microsoft-defender-endpoint",
+  "title": "What's new in Defender for Endpoint",
+  "section": "11. Endpoint forensics — Defender for Endpoint",
+  "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
+  "summary": "IP containment (Contain IP) now generally available in automatic attack disruption",
+  "old_text": "(none)",
+  "new_text": "IP containment (Contain IP) is now generally available.",
+  "updated_at": "2026-12-29T18:35:00Z",
+  "detected_at": "2026-12-29T23:07:56+00:00"
+ }
+]

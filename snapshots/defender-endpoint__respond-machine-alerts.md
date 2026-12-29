@@ -244,7 +244,7 @@ When a device is isolated automatically:
 
 Note
 
-Automatic device isolation works only on end-user workstations that are onboarded and managed by Microsoft Defender for Endpoint.
+Automatic attack disruption normally isolates only end-user workstations that are onboarded to and managed by Microsoft Defender for Endpoint. Defender might also isolate servers to stop the attacker's progress, but only if it determines that a compromise involves an agentic offensive framework (AOF).
 
 To manually isolate a device, see [Isolate devices from the network](#isolate-devices-from-the-network).
 
@@ -415,10 +415,6 @@ You can stop containing a device at any time.
 2. Select **Release from containment** from the action menu. Releasing from containment restores the device's connection to the network.
 
 ## Contain IP addresses of undiscovered devices
-
-Important
-
-Some information in this article relates to prereleased product, which might be substantially modified before it's commercially released. Microsoft makes no warranties, express or implied, with respect to the information provided here.
 
 Defender for Endpoint can also contain IP addresses linked to devices that are undiscovered or not onboarded. Containing an IP address stops attackers from spreading attacks to other devices. When an IP address is contained, all onboarded devices block incoming and outgoing traffic with devices that use that IP address.
 

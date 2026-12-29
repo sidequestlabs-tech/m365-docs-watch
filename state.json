@@ -121,19 +121,20 @@
    "recent_pushes": []
   },
   "defender-endpoint__respond-machine-alerts": {
-   "hash": "3da48cb3db7cdf3b4b173e0a522e682f421826c98157bc01a01880471a9383cd",
+   "hash": "e38c015ebd7167427174bbf7bf53487f9723d1ea25842b2fd7306c8fe595a356",
    "ms_date": "2026-12-16T00:00:00Z",
-   "updated_at": "2026-12-29T13:34:00Z",
+   "updated_at": "2026-12-29T18:35:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": [
-    "0a2f668d354e8de9|2026-12-29T16:57:42+00:00"
+    "0a2f668d354e8de9|2026-12-29T16:57:42+00:00",
+    "332928fd470cf4ed|2026-12-29T23:07:56+00:00"
    ]
   },
   "defender-endpoint__whats-new-in-microsoft-defender-endpoint": {
-   "hash": "e514680440889823287c9e6c71e010246ab876871b3e8f3d3c1026570cac938c",
+   "hash": "1ed7213742e0d97a33bad1cafdd065b82ef7e778f3e639d6e21c266c3f2a76ad",
    "ms_date": "2026-12-04T00:00:00Z",
-   "updated_at": "2026-12-21T13:34:00Z",
+   "updated_at": "2026-12-29T18:35:00Z",
    "failures": 0,
    "missing": false,
    "recent_pushes": []
