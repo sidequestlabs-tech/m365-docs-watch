@@ -10,5 +10,19 @@
   "new_text": "IP containment (Contain IP) is now generally available.",
   "updated_at": "2026-12-29T18:35:00Z",
   "detected_at": "2026-12-29T23:07:56+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/defender-xdr/automatic-attack-disruption",
+  "found_on": "https://learn.microsoft.com/en-us/defender-xdr/whats-new",
+  "section": "9. Change feeds & licensing (watch these for *new* things)",
+  "detected_at": "2026-12-30T05:04:04+00:00"
+ },
+ {
+  "kind": "suggestion",
+  "url": "https://learn.microsoft.com/en-us/defender-xdr/configure-attack-disruption",
+  "found_on": "https://learn.microsoft.com/en-us/defender-xdr/whats-new",
+  "section": "9. Change feeds & licensing (watch these for *new* things)",
+  "detected_at": "2026-12-30T05:04:04+00:00"
  }
 ]
