@@ -289,9 +289,7 @@
    "updated_at": "2026-12-27T13:36:00Z",
    "failures": 0,
    "missing": false,
-   "recent_pushes": [
-    "5a5a0c2d598d723d|2026-12-24T18:20:36+00:00"
-   ]
+   "recent_pushes": []
   },
   "defender-xdr__advanced-hunting-urlclickevents-table": {
    "hash": "fa1bca3db1f7de16128cdc6fa123cc4ef748ddf4b788495db7283f17ab488d0c",
@@ -324,7 +322,6 @@
    "failures": 0,
    "missing": false,
    "recent_pushes": [
-    "61ae458e661d01db|2026-12-24T18:20:36+00:00",
     "b8c33b3a8ae1b2fd|2026-12-30T05:04:04+00:00"
    ]
   },
